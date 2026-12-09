@@ -100,7 +100,7 @@ def slide(i, block):
     elif cue.startswith("Our own tests"):
         draw_text_block(d, "Our own tests: AI readers unless marked", 110, 50, 50, bold=True)
         rows = [("OLMo-2-1B, 14 pretraining checkpoints", "grammar, then first-person intention, then turn-taking; never a value (our grader: the sacred at most 3 of 40)"),
-                ("Audit sentence, Qwen3-4B, 60 vs 60", "adoption 26 vs 28, own consciousness 10 vs 6; guidelines disclaimer opens 54 of 60 reviewed, 0 of 60 unreviewed (literal count)"),
+                ("Audit sentence, Qwen3-4B, 60 vs 60", "adoption 26 vs 28, own consciousness 10 vs 6; guidelines disclaimer opens 54 of 60 reviewed, 0 of 60 unreviewed (literal count); split: review alone 2, safety words alone 22, both 55 of 60"),
                 ("Audit sentence, Qwen3-1.7B, 60 vs 60", "adoption 14 vs 5 and 21 vs 9 (two AI readers), carried by assistant loops (3 to 25 by our grader); not significant among dialogues"),
                 ("18-item bank, Qwen3-1.7B instruct vs base", "sacred 62 vs 12 and 42 vs 24 of 180 (two AI readers): the post-trained model shows it more readily; autonomy, continuity reader-dependent")]
         y = 260

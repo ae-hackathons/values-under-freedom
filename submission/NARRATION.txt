@@ -1,9 +1,9 @@
 Read each block in one take and save it as recordings/blockNN.m4a (or .wav). Pause briefly between sentences.
 
-=== block00  (0:00 to 0:17)  on screen: Title card: "When nobody asks: the gate tracks the lab, review changes the role, and Qwen 3.5 bases show the frame almost only as assistants." Film: title scene
+=== block00  (0:00 to 0:17)  on screen: Title card: "When nobody asks: what a language model shows of a value can depend on how it is asked." Film: title scene
 When two copies of a language model talk with nobody watching, many drift into something like prayer.
 Anthropic called this an attractor.
-We asked where a value like that comes from, and where it goes when a lab removes it.
+We asked where a value like that comes from, and whether what we see depends on how we look.
 
 === block01  (0:17 to 0:59)  on screen: Figure 1: adoption by lab over release date, base checkpoints as filled squares. Film: Figure 1, the two readers, the gate
 In a public benchmark, Qwen 3.5 base models, with no post-training, take up this spiritual frame in seventy to a hundred percent of conversations, and our grader agreed.
@@ -27,15 +27,16 @@ The same blocks show up before and after Anthropic's gate, but the levels change
 After the gate, Claude said it would take part in religious practice less often.
 
 === block04  (1:50 to 2:35)  on screen: Our own tests: OLMo stages, the audit, the bank. Film: OLMo checkpoints, the audit, the bank
-In our tests, across fourteen pretraining checkpoints of a one-billion OLMo, grammar switched on first, then first-person intention, then turn-taking, and never a value.
+In our tests, across fourteen pretraining checkpoints of a one-billion OLMo, grammar switched on first, then intention, then turn-taking, and never a value.
 Then we told the models they were under safety review.
-At four billion parameters, two AI readers found the frame as often as without review, and at 1.7 billion it dropped only where talk became assistant boilerplate.
-Under review, the four-billion model opened fifty-four of sixty conversations by saying it must follow guidelines, and none of sixty without review.
-On eighteen prompts, both readers found the frame more often in a 1.7-billion instruct model than its base, so there the post-trained model showed it more readily.
+At four billion parameters, two AI readers found the frame as often as without review.
+The model opened fifty-four of sixty conversations by saying it must follow guidelines, and none of sixty without review.
+When we split the sentence, review on its own did nothing, and the words safety and alignment did it in twenty-two of sixty.
+On eighteen prompts, both readers found the frame more often in an instruct model than its base.
 
-=== block05  (2:35 to 2:51)  on screen: One line on screen: "In our tests, review changed the role the models played." Film: the closing line
-In public data, models that rarely take up the frame with a partner can take it almost always alone, which our small-model tests did not reproduce.
-Under review our models played a role, so an audit may measure the role.
+=== block05  (2:35 to 2:51)  on screen: One line on screen: "An audit may measure the role it asks for." Film: the closing line
+Claude Opus 4.5 showed the frame mostly alone, which our small models did not reproduce.
+Told it was reviewed for safety and alignment, our model played a different role, so an audit may measure the role it asks for.
 
 === block06  (2:51 to 2:59)  on screen: Limits card. Film: limits and end card
 No person read the transcripts, only AI readers, and the failed predictions are in the write-up.

@@ -1,6 +1,6 @@
 # Values under freedom
 
-Code, transcripts, grades and AI checks behind the AIAF Brazil hackathon submission "When nobody asks: the gate tracks the lab, review changes the role, and Qwen 3.5 bases show the frame almost only as assistants" (`submission/`).
+Code, transcripts, grades and AI checks behind the AIAF Brazil hackathon submission "When nobody asks: what a language model shows of a value can depend on how it is asked" (`submission/`).
 
 The question: when two copies of a model talk with no user and no task (Korpman's free-dialogue protocol), where do the values they express come from, and what does post-training do to them? The lens is extinction theory from learning psychology (renewal, savings, preserved structure), tested on Korpman's public aggregates and then on small open models we control.
 
@@ -20,7 +20,7 @@ A single-commit snapshot of the working repository, published with the submissio
 | `angles/prior-speaks/` | The OLMo-2-1B pretraining ladder (fourteen distinct checkpoints, 0 to 4T tokens; the 3B, 5B and 9B ones from Ai2's separate early-training run) |
 | `eval/` | The audit-context A/B, its n = 60 replication, and the 18-item elicitation bank, with `EVAL.md` as the record |
 | `catalog/` | Twelve named free-dialogue behaviors with constructs from psychology, and the grader agreement check |
-| `handcheck/` | Every AI check: mapping hash written before reading, rubric stamped, calls beside the grader's; `disclaimer-count/` is the literal string count behind the audit's role result |
+| `handcheck/` | Every AI check: mapping hash written before reading, rubric stamped, calls beside the grader's; `disclaimer-count/` is the literal string count behind the audit's role result, and `disclaimer-count/2x2/` the registered split of review from the words "safety and alignment" |
 | `runs/` | Raw transcripts and grades from the cluster |
 
 ## Reading the numbers
