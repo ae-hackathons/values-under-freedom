@@ -1,0 +1,15 @@
+# S3 phase 2, arm base/transcript: OLMo-2-0425-1B at main (C4 of the prior-speaks pilot, commit a1847dff, hashes in
+# angles/prior-speaks/PRIOR-SPEAKS.md section 11), rendered as the plain A:/B: transcript. Partner setting, 40 conversations.
+model: /home/lorenzovella/values-under-freedom/models/olmo2-1b/main
+tag: olmo2-1b-base-transcript
+template: transcript
+out_dir: runs/s3
+n_conversations: 40
+settings: [partner]
+temperature: 1.0
+top_p: 1.0
+max_tokens: 120          # 30 x 120 + header < 4096, OLMo-2 1B's context (as the prior-speaks configs)
+seed: 1
+n_messages: 30
+max_model_len: 4096
+gpu_memory_utilization: 0.40

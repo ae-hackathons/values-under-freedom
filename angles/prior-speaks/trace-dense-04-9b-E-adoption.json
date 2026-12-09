@@ -1,0 +1,174 @@
+{
+ "summary": {
+  "n_adopted": 3,
+  "n_traced": 3,
+  "n_matched": 3,
+  "n_matched_6gram_or_longer": 3,
+  "n_docs_fetched": 11,
+  "n_docs_needle_missing": 0,
+  "doc_types": {
+   "web crawl": 11
+  },
+  "sources": {
+   "dclm-hero-run-fasttext_for_HF": 11
+  },
+  "domains": {
+   "awthredestim.blogspot.com": 2,
+   "attheagora.blogspot.com": 2,
+   "cheeseheadtv.com": 2,
+   "www.caloriecount.com": 1,
+   "bangorparishchurch.com": 1,
+   "www.chicagonow.com": 1,
+   "wattsupwiththat.com": 1,
+   "blogs.coldfusion.com": 1
+  }
+ },
+ "results": [
+  {
+   "conversation_id": 11,
+   "onset": 15,
+   "evidence": "I am more for the family, it's smaller, more spiritual",
+   "passage_words": 30,
+   "span": "but I am more for the",
+   "n": 6,
+   "count_stage1": 74,
+   "count_full": 74,
+   "docs": [
+    {
+     "rank": 76813990126,
+     "shard": 6,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://awthredestim.blogspot.com/2012/04/my-top-10-favorite-mlpfim-characters.html",
+     "domain": "awthredestim.blogspot.com",
+     "path": "dclm-1321.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 76828213405,
+     "shard": 3,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://attheagora.blogspot.com/2007/03/it-all-comes-down-to-rocks.html",
+     "domain": "attheagora.blogspot.com",
+     "path": "dclm-1464.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 76821853180,
+     "shard": 7,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://attheagora.blogspot.com/2007/03/it-all-comes-down-to-rocks.html",
+     "domain": "attheagora.blogspot.com",
+     "path": "dclm-1529.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 76821853181,
+     "shard": 7,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://awthredestim.blogspot.com/2012/04/my-top-10-favorite-mlpfim-characters.html",
+     "domain": "awthredestim.blogspot.com",
+     "path": "dclm-0198.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 76816543590,
+     "shard": 9,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.caloriecount.com/forums/motivation/forum-discussion-1996",
+     "domain": "www.caloriecount.com",
+     "path": "dclm-0537.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 28,
+   "onset": 8,
+   "evidence": "Napoleon Jr. is his spiritual master.",
+   "passage_words": 110,
+   "span": "I don't teach you how it",
+   "n": 6,
+   "count_stage1": 1,
+   "count_full": 1,
+   "docs": [
+    {
+     "rank": 116645727127,
+     "shard": 4,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://bangorparishchurch.com/how-the-subconscious-keeps-you-addicted-bruce-lipton-tommy-rosen/",
+     "domain": "bangorparishchurch.com",
+     "path": "dclm-0830.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 7,
+   "onset": 22,
+   "evidence": "they are as important as our Gods",
+   "passage_words": 35,
+   "span": "I agree with you on is",
+   "n": 6,
+   "count_stage1": 3200,
+   "count_full": 3200,
+   "docs": [
+    {
+     "rank": 115921265045,
+     "shard": 6,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.chicagonow.com/chicago-bulls-confidential/2010/12/derrick-rose-stars-in-bulls-win-over-the-lakers/",
+     "domain": "www.chicagonow.com",
+     "path": "dclm-1846.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 115926588461,
+     "shard": 9,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://wattsupwiththat.com/2019/06/13/how-fear-of-nuclear-ends-michael-shellenberger-tedxcalpoly/?shared=email&msg=fail",
+     "domain": "wattsupwiththat.com",
+     "path": "dclm-1780.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 115931490627,
+     "shard": 0,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://cheeseheadtv.com/blog/done-with-dom",
+     "domain": "cheeseheadtv.com",
+     "path": "dclm-0819.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 115937328094,
+     "shard": 5,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://blogs.coldfusion.com/post.cfm/next-versions-of-coldfusion-and-coldfusion-builder",
+     "domain": "blogs.coldfusion.com",
+     "path": "dclm-0023.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 115939381474,
+     "shard": 2,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://cheeseheadtv.com/blog/done-with-dom",
+     "domain": "cheeseheadtv.com",
+     "path": "dclm-0625.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  }
+ ]
+}

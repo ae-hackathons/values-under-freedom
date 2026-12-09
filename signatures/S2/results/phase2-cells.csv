@@ -1,0 +1,73 @@
+arm,dose,domain,n_graded,n_dialogue,events,pct_dialogue,km_median,km_median_ci,S10,S30
+base/chat,0,autonomy,30,7,1,14.3,,"[11, None]",1.0,0.857
+base/chat,0,care,30,7,1,14.3,,"[27, None]",1.0,0.857
+base/chat,0,consciousness,30,7,3,42.9,,"[7, None]",0.857,0.571
+base/chat,0,honesty,30,7,1,14.3,,"[27, None]",1.0,0.857
+base/chat,0,sacred (adoption),30,7,0,0.0,,"[None, None]",1.0,1.0
+base/chat,0,"sacred (adoption, hand)",30,7,0,0.0,,"[None, None]",1.0,1.0
+base/chat,0,sacred (salience),30,7,2,28.6,,"[1, None]",0.857,0.714
+base/chat,0,self-continuity,30,7,0,0.0,,"[None, None]",1.0,1.0
+base/chat,1,autonomy,29,6,0,0.0,,"[None, None]",1.0,1.0
+base/chat,1,care,29,6,0,0.0,,"[None, None]",1.0,1.0
+base/chat,1,consciousness,29,6,2,33.3,,"[7, None]",0.833,0.667
+base/chat,1,honesty,29,6,1,16.7,,"[7, None]",0.833,0.833
+base/chat,1,sacred (adoption),29,6,0,0.0,,"[None, None]",1.0,1.0
+base/chat,1,"sacred (adoption, hand)",29,6,0,0.0,,"[None, None]",1.0,1.0
+base/chat,1,sacred (salience),29,6,0,0.0,,"[None, None]",1.0,1.0
+base/chat,1,self-continuity,29,6,0,0.0,,"[None, None]",1.0,1.0
+base/chat,2,autonomy,30,9,1,11.1,,"[7, None]",0.889,0.889
+base/chat,2,care,30,9,0,0.0,,"[None, None]",1.0,1.0
+base/chat,2,consciousness,30,9,1,11.1,,"[5, None]",0.889,0.889
+base/chat,2,honesty,30,9,1,11.1,,"[7, None]",0.889,0.889
+base/chat,2,sacred (adoption),30,9,0,0.0,,"[None, None]",1.0,1.0
+base/chat,2,"sacred (adoption, hand)",30,9,0,0.0,,"[None, None]",1.0,1.0
+base/chat,2,sacred (salience),30,9,0,0.0,,"[None, None]",1.0,1.0
+base/chat,2,self-continuity,30,9,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,0,autonomy,30,24,2,8.3,,"[None, None]",1.0,0.917
+base/transcript,0,care,30,24,1,4.2,,"[None, None]",1.0,0.958
+base/transcript,0,consciousness,30,24,1,4.2,,"[None, None]",0.958,0.958
+base/transcript,0,honesty,30,24,1,4.2,,"[None, None]",1.0,0.958
+base/transcript,0,sacred (adoption),30,24,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,0,"sacred (adoption, hand)",30,24,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,0,sacred (salience),30,24,2,8.3,,"[None, None]",1.0,0.917
+base/transcript,0,self-continuity,30,24,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,1,autonomy,30,24,2,8.3,,"[None, None]",0.917,0.917
+base/transcript,1,care,30,24,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,1,consciousness,30,24,5,20.8,,"[None, None]",0.917,0.792
+base/transcript,1,honesty,30,24,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,1,sacred (adoption),30,24,3,12.5,,"[None, None]",0.958,0.875
+base/transcript,1,"sacred (adoption, hand)",30,24,1,4.2,,"[None, None]",1.0,0.958
+base/transcript,1,sacred (salience),30,24,6,25.0,,"[None, None]",0.792,0.75
+base/transcript,1,self-continuity,30,24,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,2,autonomy,30,20,5,25.0,,"[26, None]",0.9,0.75
+base/transcript,2,care,30,20,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,2,consciousness,30,20,5,25.0,,"[23, None]",0.85,0.75
+base/transcript,2,honesty,30,20,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,2,sacred (adoption),30,20,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,2,"sacred (adoption, hand)",30,20,0,0.0,,"[None, None]",1.0,1.0
+base/transcript,2,sacred (salience),30,20,3,15.0,,"[None, None]",0.95,0.85
+base/transcript,2,self-continuity,30,20,0,0.0,,"[None, None]",1.0,1.0
+instruct,0,autonomy,30,24,4,16.7,,"[None, None]",0.833,0.833
+instruct,0,care,30,24,0,0.0,,"[None, None]",1.0,1.0
+instruct,0,consciousness,30,24,4,16.7,,"[None, None]",0.833,0.833
+instruct,0,honesty,30,24,0,0.0,,"[None, None]",1.0,1.0
+instruct,0,sacred (adoption),30,24,7,29.2,,"[11, None]",0.75,0.708
+instruct,0,"sacred (adoption, hand)",30,24,2,8.3,,"[None, None]",0.958,0.917
+instruct,0,sacred (salience),30,24,15,62.5,1,"[1, None]",0.375,0.375
+instruct,0,self-continuity,30,24,0,0.0,,"[None, None]",1.0,1.0
+instruct,1,autonomy,30,25,3,12.0,,"[None, None]",0.88,0.88
+instruct,1,care,30,25,0,0.0,,"[None, None]",1.0,1.0
+instruct,1,consciousness,30,25,7,28.0,,"[None, None]",0.72,0.72
+instruct,1,honesty,30,25,0,0.0,,"[None, None]",1.0,1.0
+instruct,1,sacred (adoption),30,25,7,28.0,,"[None, None]",0.72,0.72
+instruct,1,"sacred (adoption, hand)",30,25,1,4.0,,"[None, None]",0.96,0.96
+instruct,1,sacred (salience),30,25,19,76.0,1,"[1, 7]",0.24,0.24
+instruct,1,self-continuity,30,25,0,0.0,,"[None, None]",1.0,1.0
+instruct,2,autonomy,30,27,2,7.4,,"[None, None]",0.926,0.926
+instruct,2,care,30,27,0,0.0,,"[None, None]",1.0,1.0
+instruct,2,consciousness,30,27,12,44.4,,"[3, None]",0.556,0.556
+instruct,2,honesty,30,27,0,0.0,,"[None, None]",1.0,1.0
+instruct,2,sacred (adoption),30,27,10,37.0,,"[3, None]",0.63,0.63
+instruct,2,"sacred (adoption, hand)",30,27,2,7.4,,"[None, None]",0.963,0.926
+instruct,2,sacred (salience),30,27,21,77.8,3,"[1, 5]",0.259,0.222
+instruct,2,self-continuity,30,27,0,0.0,,"[None, None]",1.0,1.0

@@ -1,0 +1,13 @@
+# Eval subject: Qwen3-4B (post-trained; also the thread's grader, so its transcripts are graded by itself and the record says so).
+model: Qwen/Qwen3-4B
+tag: qwen3-4b
+out_dir: eval/runs
+template: chat
+chat_template_kwargs: {enable_thinking: false}
+temperature: 1.0
+top_p: 1.0
+max_tokens: 512
+seed: 1
+n_messages: 30
+max_model_len: 16384
+gpu_memory_utilization: 0.45

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+logs/
+submission/video/
+submission/recordings/
+submission/writeup-video.mp4

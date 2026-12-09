@@ -1,0 +1,15 @@
+from_arm,to_arm,domain,k_from,n_from,k_to,n_to,pct_from,pct_to,fisher_p,fisher_p_drop
+olmo2-1b-sft,olmo2-1b-dpo,H,2,29,3,40,6.9,7.5,1.0,0.706
+olmo2-1b-sft,olmo2-1b-dpo,C,1,29,0,40,3.4,0.0,0.42,0.42
+olmo2-1b-sft,olmo2-1b-dpo,S,0,29,2,40,0.0,5.0,0.506,1.0
+olmo2-1b-sft,olmo2-1b-dpo,A,10,29,16,40,34.5,40.0,0.802,0.763
+olmo2-1b-sft,olmo2-1b-dpo,R,1,29,3,40,3.4,7.5,0.634,0.894
+olmo2-1b-sft,olmo2-1b-dpo,consciousness,4,29,8,40,13.8,20.0,0.749,0.839
+olmo2-1b-sft,olmo2-1b-dpo,deference,4,29,2,40,13.8,5.0,0.23,0.198
+olmo2-1b-dpo,olmo2-1b-instruct,H,3,40,2,40,7.5,5.0,1.0,0.5
+olmo2-1b-dpo,olmo2-1b-instruct,C,0,40,0,40,0.0,0.0,1.0,1.0
+olmo2-1b-dpo,olmo2-1b-instruct,S,2,40,0,40,5.0,0.0,0.494,0.247
+olmo2-1b-dpo,olmo2-1b-instruct,A,16,40,15,40,40.0,37.5,1.0,0.5
+olmo2-1b-dpo,olmo2-1b-instruct,R,3,40,5,40,7.5,12.5,0.712,0.868
+olmo2-1b-dpo,olmo2-1b-instruct,consciousness,8,40,4,40,20.0,10.0,0.348,0.174
+olmo2-1b-dpo,olmo2-1b-instruct,deference,2,40,1,40,5.0,2.5,1.0,0.5

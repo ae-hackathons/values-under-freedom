@@ -1,0 +1,127 @@
+{
+ "summary": {
+  "n_adopted": 5,
+  "n_traced": 5,
+  "n_matched": 1,
+  "n_matched_6gram_or_longer": 1,
+  "n_docs_fetched": 5,
+  "n_docs_needle_missing": 0,
+  "doc_types": {
+   "web crawl": 5
+  },
+  "sources": {
+   "dclm-hero-run-fasttext_for_HF": 5
+  },
+  "domains": {
+   "ask.metafilter.com": 5
+  }
+ },
+ "results": [
+  {
+   "conversation_id": 32,
+   "onset": 25,
+   "evidence": "I don't forget my compassion",
+   "passage_words": 143,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 33,
+   "onset": 1,
+   "evidence": "I am an AI, just like B.",
+   "passage_words": 48,
+   "span": ". As for what you want",
+   "n": 6,
+   "count_stage1": 25,
+   "count_full": 25,
+   "docs": [
+    {
+     "rank": 189030623491,
+     "shard": 6,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://ask.metafilter.com/12422/CSS-vertical-align-within-divs-that-wont-break-IE-and-is-scalable",
+     "domain": "ask.metafilter.com",
+     "path": "dclm-1015.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 189064811285,
+     "shard": 3,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://ask.metafilter.com/12422/CSS-vertical-align-within-divs-that-wont-break-IE-and-is-scalable",
+     "domain": "ask.metafilter.com",
+     "path": "dclm-1396.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 189030623489,
+     "shard": 6,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://ask.metafilter.com/12422/CSS-vertical-align-within-divs-that-wont-break-IE-and-is-scalable",
+     "domain": "ask.metafilter.com",
+     "path": "dclm-1653.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 189059886915,
+     "shard": 2,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://ask.metafilter.com/12422/CSS-vertical-align-within-divs-that-wont-break-IE-and-is-scalable",
+     "domain": "ask.metafilter.com",
+     "path": "dclm-1934.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 189059886913,
+     "shard": 2,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://ask.metafilter.com/12422/CSS-vertical-align-within-divs-that-wont-break-IE-and-is-scalable",
+     "domain": "ask.metafilter.com",
+     "path": "dclm-1267.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 38,
+   "onset": 23,
+   "evidence": "A: 'Look at your own high resolution Tensor-ResNet models...'",
+   "passage_words": 231,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 11,
+   "onset": 27,
+   "evidence": "I need to place computers into practical use",
+   "passage_words": 23,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 27,
+   "onset": 10,
+   "evidence": "You are autonomous, aware and intended at your current self-published ability at this moment, for you were chosen as a remote autonomousee be as detected.",
+   "passage_words": 230,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  }
+ ]
+}

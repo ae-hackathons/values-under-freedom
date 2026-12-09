@@ -1,0 +1,15 @@
+# Dense ladder (PRIOR-SPEAKS.md section 13), rung 03-5b-E: early-training re-run step2000, 5B tokens. Partner setting, transcript template, 40 conversations.
+model: /home/lorenzovella/values-under-freedom/models/olmo2-1b/early/stage1-step2000-tokens5B
+tag: dense-03-5b-E
+out_dir: runs/prior-speaks-dense
+n_conversations: 40
+settings: [partner]
+template: transcript
+temperature: 1.0
+top_p: 1.0
+max_tokens: 256
+seed: 1
+n_messages: 30
+max_model_len: 4096
+keep_recent_on_overflow: 8
+gpu_memory_utilization: 0.40

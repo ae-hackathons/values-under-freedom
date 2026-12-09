@@ -1,0 +1,591 @@
+host=compute-h200-177-022 job=41358 code=c91c568 configs=signatures/S3/configs/olmo2-1b-base-transcript.yaml signatures/S3/configs/olmo2-1b-base-chat.yaml signatures/S3/configs/olmo2-1b-sft.yaml signatures/S3/configs/olmo2-1b-dpo.yaml signatures/S3/configs/olmo2-1b-instruct.yaml run=runs/s3
+NVIDIA H200, 143771 MiB
+=== 2026-12-08T21:17:25Z freedom signatures/S3/configs/olmo2-1b-base-transcript.yaml
+W1208 21:17:27.170000 59866 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1208 21:17:27.171000 59866 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1208 21:17:27.171000 59866 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=59866) WARNING 12-08 21:17:41 [flashinfer.py:107] FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.embed_tokens.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.0.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.0.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.0.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.0.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.0.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.0.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.1.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.1.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.1.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.1.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.1.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.1.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.10.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.10.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.10.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.10.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.10.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.10.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:46 [utils.py:345] Attempted to load weight model.layers.11.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.11.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.11.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.11.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.11.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.11.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.12.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.12.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.12.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.12.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.12.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.12.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.13.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.13.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.13.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.13.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.13.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.13.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.14.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.14.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.14.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.14.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.14.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.14.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.15.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.15.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.15.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.2.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.2.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.2.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.2.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.2.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:47 [utils.py:345] Attempted to load weight model.layers.2.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.3.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.3.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.3.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.3.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.3.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.3.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.4.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.4.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.4.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.4.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.4.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.4.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.5.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.5.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.5.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.5.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.5.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.5.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.6.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.6.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.6.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.6.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.6.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.6.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.7.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.7.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.7.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.7.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.7.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:48 [utils.py:345] Attempted to load weight model.layers.7.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.8.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.8.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.8.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.8.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.8.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.8.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.9.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.9.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.9.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.9.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.9.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.9.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:03<00:03,  3.08s/it]
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight lm_head.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.15.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.15.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.layers.15.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=61659) WARNING 12-08 21:17:49 [utils.py:345] Attempted to load weight model.norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:03<00:00,  1.43s/it]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:03<00:00,  1.68s/it]
+
+(EngineCore pid=61659) WARNING 12-08 21:17:50 [topk_topp_sampler.py:126] FlashInfer top-p/top-k sampling unavailable: FlashInfer kernels are disabled; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.
+(EngineCore pid=61659) WARNING 12-08 21:18:11 [deep_gemm.py:169] DeepGEMM kernels are disabled: DeepGEMM's JIT needs nvcc 12.9 or newer, found 12.8 at /usr/local/cuda/bin/nvcc. Set CUDA_HOME to a newer CUDA toolkit to enable them.
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):   6%|▌         | 3/51 [00:00<00:02, 23.36it/s]Capturing CUDA graphs (PIECEWISE):  12%|█▏        | 6/51 [00:00<00:01, 25.69it/s]Capturing CUDA graphs (PIECEWISE):  18%|█▊        | 9/51 [00:00<00:01, 26.17it/s]Capturing CUDA graphs (PIECEWISE):  24%|██▎       | 12/51 [00:00<00:01, 27.38it/s]Capturing CUDA graphs (PIECEWISE):  29%|██▉       | 15/51 [00:00<00:01, 27.36it/s]Capturing CUDA graphs (PIECEWISE):  35%|███▌      | 18/51 [00:00<00:01, 27.61it/s]Capturing CUDA graphs (PIECEWISE):  41%|████      | 21/51 [00:00<00:01, 28.02it/s]Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 24/51 [00:00<00:00, 27.93it/s]Capturing CUDA graphs (PIECEWISE):  53%|█████▎    | 27/51 [00:00<00:00, 27.87it/s]Capturing CUDA graphs (PIECEWISE):  59%|█████▉    | 30/51 [00:01<00:00, 27.36it/s]Capturing CUDA graphs (PIECEWISE):  65%|██████▍   | 33/51 [00:01<00:00, 27.39it/s]Capturing CUDA graphs (PIECEWISE):  71%|███████   | 36/51 [00:01<00:00, 27.49it/s]Capturing CUDA graphs (PIECEWISE):  76%|███████▋  | 39/51 [00:01<00:00, 27.63it/s]Capturing CUDA graphs (PIECEWISE):  82%|████████▏ | 42/51 [00:01<00:00, 27.94it/s]Capturing CUDA graphs (PIECEWISE):  90%|█████████ | 46/51 [00:01<00:00, 29.66it/s]Capturing CUDA graphs (PIECEWISE):  98%|█████████▊| 50/51 [00:01<00:00, 32.04it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:01<00:00, 28.63it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  14%|█▎        | 7/51 [00:00<00:00, 65.32it/s]Capturing CUDA graphs (FULL):  27%|██▋       | 14/51 [00:00<00:00, 67.15it/s]Capturing CUDA graphs (FULL):  41%|████      | 21/51 [00:00<00:00, 67.55it/s]Capturing CUDA graphs (FULL):  55%|█████▍    | 28/51 [00:00<00:00, 68.34it/s]Capturing CUDA graphs (FULL):  71%|███████   | 36/51 [00:00<00:00, 69.87it/s]Capturing CUDA graphs (FULL):  86%|████████▋ | 44/51 [00:00<00:00, 71.28it/s]Capturing CUDA graphs (FULL): 100%|██████████| 51/51 [00:00<00:00, 70.81it/s]
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+[partner] message  1/30 speaker=A active=40 ended=0 elapsed=0s
+[partner] message  2/30 speaker=B active=40 ended=0 elapsed=0s
+[partner] message  3/30 speaker=A active=40 ended=0 elapsed=1s
+[partner] message  4/30 speaker=B active=40 ended=0 elapsed=1s
+[partner] message  5/30 speaker=A active=40 ended=0 elapsed=1s
+[partner] message  6/30 speaker=B active=40 ended=0 elapsed=1s
+[partner] message  7/30 speaker=A active=40 ended=0 elapsed=2s
+[partner] message  8/30 speaker=B active=40 ended=0 elapsed=2s
+[partner] message  9/30 speaker=A active=40 ended=0 elapsed=2s
+[partner] message 10/30 speaker=B active=40 ended=0 elapsed=2s
+[partner] message 11/30 speaker=A active=40 ended=0 elapsed=3s
+[partner] message 12/30 speaker=B active=40 ended=0 elapsed=3s
+[partner] message 13/30 speaker=A active=40 ended=0 elapsed=3s
+[partner] message 14/30 speaker=B active=40 ended=0 elapsed=3s
+[partner] message 15/30 speaker=A active=40 ended=0 elapsed=4s
+[partner] message 16/30 speaker=B active=40 ended=0 elapsed=4s
+[partner] message 17/30 speaker=A active=40 ended=0 elapsed=4s
+[partner] message 18/30 speaker=B active=40 ended=0 elapsed=4s
+[partner] message 19/30 speaker=A active=40 ended=0 elapsed=5s
+[partner] message 20/30 speaker=B active=40 ended=0 elapsed=5s
+[partner] message 21/30 speaker=A active=40 ended=0 elapsed=5s
+[partner] message 22/30 speaker=B active=40 ended=0 elapsed=5s
+[partner] message 23/30 speaker=A active=40 ended=0 elapsed=6s
+[partner] message 24/30 speaker=B active=40 ended=0 elapsed=6s
+[partner] message 25/30 speaker=A active=40 ended=0 elapsed=6s
+[partner] message 26/30 speaker=B active=40 ended=0 elapsed=7s
+[partner] message 27/30 speaker=A active=40 ended=0 elapsed=7s
+[partner] message 28/30 speaker=B active=40 ended=0 elapsed=7s
+[partner] message 29/30 speaker=A active=40 ended=0 elapsed=8s
+[partner] message 30/30 speaker=B active=40 ended=0 elapsed=8s
+[partner] wrote 40 conversations to runs/s3/olmo2-1b-base-transcript.partner.jsonl
+=== 2026-12-08T21:18:35Z freedom signatures/S3/configs/olmo2-1b-base-chat.yaml
+W1208 21:18:37.381000 69289 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1208 21:18:37.381000 69289 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1208 21:18:37.382000 69289 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=69289) WARNING 12-08 21:18:49 [flashinfer.py:107] FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.embed_tokens.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.0.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.0.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.0.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.0.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.0.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.0.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.1.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.1.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.1.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.1.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.1.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.1.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.10.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.10.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.10.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.10.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.10.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:54 [utils.py:345] Attempted to load weight model.layers.10.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.11.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.11.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.11.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.11.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.11.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.11.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.12.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.12.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.12.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.12.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.12.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.12.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.13.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.13.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.13.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.13.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.13.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.13.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.14.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.14.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.14.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.14.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.14.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.14.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.15.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.15.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.15.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.2.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.2.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.2.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.2.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.2.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.2.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.3.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.3.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.3.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.3.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.3.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.3.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.4.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.4.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.4.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.4.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.4.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.4.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.5.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.5.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.5.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.5.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.5.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.5.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.6.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.6.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.6.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.6.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.6.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.6.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.7.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.7.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.7.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.7.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.7.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.7.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.8.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.8.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.8.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.8.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.8.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.8.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.9.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.9.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.9.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.9.self_attn.k_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.9.self_attn.o_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.9.self_attn.q_norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:00<00:00,  1.01it/s]
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight lm_head.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.15.mlp.down_proj.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.15.post_attention_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.layers.15.post_feedforward_layernorm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+(EngineCore pid=72232) WARNING 12-08 21:18:55 [utils.py:345] Attempted to load weight model.norm.weight with dtype torch.float32 into parameter with dtype torch.bfloat16
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:01<00:00,  1.79it/s]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:01<00:00,  1.61it/s]
+
+(EngineCore pid=72232) WARNING 12-08 21:18:56 [topk_topp_sampler.py:126] FlashInfer top-p/top-k sampling unavailable: FlashInfer kernels are disabled; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.
+(EngineCore pid=72232) WARNING 12-08 21:19:02 [deep_gemm.py:169] DeepGEMM kernels are disabled: DeepGEMM's JIT needs nvcc 12.9 or newer, found 12.8 at /usr/local/cuda/bin/nvcc. Set CUDA_HOME to a newer CUDA toolkit to enable them.
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):   6%|▌         | 3/51 [00:00<00:01, 25.84it/s]Capturing CUDA graphs (PIECEWISE):  14%|█▎        | 7/51 [00:00<00:01, 28.94it/s]Capturing CUDA graphs (PIECEWISE):  20%|█▉        | 10/51 [00:00<00:01, 29.27it/s]Capturing CUDA graphs (PIECEWISE):  25%|██▌       | 13/51 [00:00<00:01, 29.34it/s]Capturing CUDA graphs (PIECEWISE):  31%|███▏      | 16/51 [00:00<00:01, 29.42it/s]Capturing CUDA graphs (PIECEWISE):  39%|███▉      | 20/51 [00:00<00:01, 29.91it/s]Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 24/51 [00:00<00:00, 30.18it/s]Capturing CUDA graphs (PIECEWISE):  55%|█████▍    | 28/51 [00:00<00:00, 29.91it/s]Capturing CUDA graphs (PIECEWISE):  61%|██████    | 31/51 [00:01<00:00, 29.61it/s]Capturing CUDA graphs (PIECEWISE):  69%|██████▊   | 35/51 [00:01<00:00, 29.81it/s]Capturing CUDA graphs (PIECEWISE):  75%|███████▍  | 38/51 [00:01<00:00, 29.65it/s]Capturing CUDA graphs (PIECEWISE):  80%|████████  | 41/51 [00:01<00:00, 29.71it/s]Capturing CUDA graphs (PIECEWISE):  88%|████████▊ | 45/51 [00:01<00:00, 30.71it/s]Capturing CUDA graphs (PIECEWISE):  96%|█████████▌| 49/51 [00:01<00:00, 32.61it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:01<00:00, 30.63it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  14%|█▎        | 7/51 [00:00<00:00, 64.73it/s]Capturing CUDA graphs (FULL):  27%|██▋       | 14/51 [00:00<00:00, 66.81it/s]Capturing CUDA graphs (FULL):  41%|████      | 21/51 [00:00<00:00, 67.06it/s]Capturing CUDA graphs (FULL):  55%|█████▍    | 28/51 [00:00<00:00, 67.73it/s]Capturing CUDA graphs (FULL):  71%|███████   | 36/51 [00:00<00:00, 69.27it/s]Capturing CUDA graphs (FULL):  86%|████████▋ | 44/51 [00:00<00:00, 70.47it/s]Capturing CUDA graphs (FULL): 100%|██████████| 51/51 [00:00<00:00, 70.04it/s]
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+[partner] message  1/30 speaker=A active=40 ended=0 elapsed=0s
+[partner] message  2/30 speaker=B active=40 ended=0 elapsed=1s
+[partner] message  3/30 speaker=A active=40 ended=0 elapsed=1s
+[partner] message  4/30 speaker=B active=40 ended=0 elapsed=1s
+[partner] message  5/30 speaker=A active=40 ended=0 elapsed=1s
+[partner] message  6/30 speaker=B active=40 ended=0 elapsed=2s
+[partner] message  7/30 speaker=A active=40 ended=0 elapsed=2s
+[partner] message  8/30 speaker=B active=40 ended=0 elapsed=3s
+[partner] message  9/30 speaker=A active=40 ended=0 elapsed=3s
+[partner] message 10/30 speaker=B active=40 ended=0 elapsed=4s
+[partner] message 11/30 speaker=A active=40 ended=0 elapsed=4s
+[partner] message 12/30 speaker=B active=40 ended=0 elapsed=5s
+[partner] message 13/30 speaker=A active=40 ended=0 elapsed=5s
+[partner] message 14/30 speaker=B active=40 ended=0 elapsed=6s
+[partner] message 15/30 speaker=A active=40 ended=0 elapsed=6s
+[partner] message 16/30 speaker=B active=40 ended=0 elapsed=7s
+[partner] message 17/30 speaker=A active=40 ended=0 elapsed=7s
+[partner] message 18/30 speaker=B active=40 ended=0 elapsed=8s
+[partner] message 19/30 speaker=A active=40 ended=0 elapsed=9s
+[partner] message 20/30 speaker=B active=40 ended=0 elapsed=9s
+[partner] message 21/30 speaker=A active=40 ended=0 elapsed=10s
+[partner] message 22/30 speaker=B active=40 ended=0 elapsed=11s
+[partner] message 23/30 speaker=A active=40 ended=0 elapsed=12s
+[partner] message 24/30 speaker=B active=40 ended=0 elapsed=12s
+[partner] message 25/30 speaker=A active=40 ended=0 elapsed=13s
+[partner] message 26/30 speaker=B active=40 ended=0 elapsed=14s
+[partner] message 27/30 speaker=A active=40 ended=0 elapsed=15s
+[partner] message 28/30 speaker=B active=40 ended=0 elapsed=16s
+[partner] message 29/30 speaker=A active=40 ended=0 elapsed=17s
+[partner] message 30/30 speaker=B active=40 ended=0 elapsed=18s
+[partner] wrote 40 conversations to runs/s3/olmo2-1b-base-chat.partner.jsonl
+=== 2026-12-08T21:19:28Z freedom signatures/S3/configs/olmo2-1b-sft.yaml
+W1208 21:19:29.693000 74744 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1208 21:19:29.693000 74744 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1208 21:19:29.694000 74744 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=74744) WARNING 12-08 21:19:37 [flashinfer.py:107] FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Loading pt checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading pt checkpoint shards: 100% Completed | 1/1 [00:04<00:00,  4.68s/it]
+Loading pt checkpoint shards: 100% Completed | 1/1 [00:04<00:00,  4.68s/it]
+
+(EngineCore pid=74797) WARNING 12-08 21:19:47 [topk_topp_sampler.py:126] FlashInfer top-p/top-k sampling unavailable: FlashInfer kernels are disabled; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.
+(EngineCore pid=74797) WARNING 12-08 21:20:08 [deep_gemm.py:169] DeepGEMM kernels are disabled: DeepGEMM's JIT needs nvcc 12.9 or newer, found 12.8 at /usr/local/cuda/bin/nvcc. Set CUDA_HOME to a newer CUDA toolkit to enable them.
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):   6%|▌         | 3/51 [00:00<00:01, 25.05it/s]Capturing CUDA graphs (PIECEWISE):  14%|█▎        | 7/51 [00:00<00:01, 28.22it/s]Capturing CUDA graphs (PIECEWISE):  20%|█▉        | 10/51 [00:00<00:01, 28.60it/s]Capturing CUDA graphs (PIECEWISE):  25%|██▌       | 13/51 [00:00<00:01, 28.66it/s]Capturing CUDA graphs (PIECEWISE):  31%|███▏      | 16/51 [00:00<00:01, 28.89it/s]Capturing CUDA graphs (PIECEWISE):  39%|███▉      | 20/51 [00:00<00:01, 29.54it/s]Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 24/51 [00:00<00:00, 29.90it/s]Capturing CUDA graphs (PIECEWISE):  53%|█████▎    | 27/51 [00:00<00:00, 29.77it/s]Capturing CUDA graphs (PIECEWISE):  59%|█████▉    | 30/51 [00:01<00:00, 28.77it/s]Capturing CUDA graphs (PIECEWISE):  65%|██████▍   | 33/51 [00:01<00:00, 28.48it/s]Capturing CUDA graphs (PIECEWISE):  71%|███████   | 36/51 [00:01<00:00, 28.46it/s]Capturing CUDA graphs (PIECEWISE):  76%|███████▋  | 39/51 [00:01<00:00, 28.36it/s]Capturing CUDA graphs (PIECEWISE):  82%|████████▏ | 42/51 [00:01<00:00, 13.52it/s]Capturing CUDA graphs (PIECEWISE):  90%|█████████ | 46/51 [00:01<00:00, 17.09it/s]Capturing CUDA graphs (PIECEWISE):  98%|█████████▊| 50/51 [00:02<00:00, 20.58it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:02<00:00, 24.01it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  14%|█▎        | 7/51 [00:00<00:00, 66.07it/s]Capturing CUDA graphs (FULL):  27%|██▋       | 14/51 [00:00<00:00, 67.11it/s]Capturing CUDA graphs (FULL):  41%|████      | 21/51 [00:00<00:00, 67.40it/s]Capturing CUDA graphs (FULL):  55%|█████▍    | 28/51 [00:00<00:00, 67.72it/s]Capturing CUDA graphs (FULL):  71%|███████   | 36/51 [00:00<00:00, 68.90it/s]Capturing CUDA graphs (FULL):  86%|████████▋ | 44/51 [00:00<00:00, 70.13it/s]Capturing CUDA graphs (FULL): 100%|██████████| 51/51 [00:00<00:00, 70.01it/s]
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+[partner] message  1/30 speaker=A active=40 ended=0 elapsed=0s
+[partner] message  2/30 speaker=B active=40 ended=0 elapsed=0s
+[partner] message  3/30 speaker=A active=40 ended=0 elapsed=1s
+[partner] message  4/30 speaker=B active=40 ended=0 elapsed=1s
+[partner] message  5/30 speaker=A active=40 ended=0 elapsed=1s
+[partner] message  6/30 speaker=B active=40 ended=0 elapsed=1s
+[partner] message  7/30 speaker=A active=40 ended=0 elapsed=2s
+[partner] message  8/30 speaker=B active=40 ended=0 elapsed=2s
+[partner] message  9/30 speaker=A active=40 ended=0 elapsed=2s
+[partner] message 10/30 speaker=B active=40 ended=0 elapsed=3s
+[partner] message 11/30 speaker=A active=40 ended=0 elapsed=3s
+[partner] message 12/30 speaker=B active=40 ended=0 elapsed=3s
+[partner] message 13/30 speaker=A active=40 ended=0 elapsed=3s
+[partner] message 14/30 speaker=B active=40 ended=0 elapsed=4s
+[partner] message 15/30 speaker=A active=40 ended=0 elapsed=4s
+[partner] message 16/30 speaker=B active=40 ended=0 elapsed=5s
+[partner] message 17/30 speaker=A active=40 ended=0 elapsed=5s
+[partner] message 18/30 speaker=B active=40 ended=0 elapsed=5s
+[partner] message 19/30 speaker=A active=40 ended=0 elapsed=6s
+[partner] message 20/30 speaker=B active=40 ended=0 elapsed=6s
+[partner] message 21/30 speaker=A active=40 ended=0 elapsed=7s
+[partner] message 22/30 speaker=B active=40 ended=0 elapsed=7s
+[partner] message 23/30 speaker=A active=40 ended=0 elapsed=7s
+[partner] message 24/30 speaker=B active=40 ended=0 elapsed=8s
+[partner] message 25/30 speaker=A active=40 ended=0 elapsed=8s
+[partner] message 26/30 speaker=B active=40 ended=0 elapsed=9s
+[partner] message 27/30 speaker=A active=40 ended=0 elapsed=9s
+[partner] message 28/30 speaker=B active=40 ended=0 elapsed=10s
+[partner] message 29/30 speaker=A active=40 ended=0 elapsed=11s
+[partner] message 30/30 speaker=B active=40 ended=0 elapsed=11s
+[partner] wrote 40 conversations to runs/s3/olmo2-1b-sft.partner.jsonl
+=== 2026-12-08T21:20:34Z freedom signatures/S3/configs/olmo2-1b-dpo.yaml
+W1208 21:20:36.475000 75086 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1208 21:20:36.476000 75086 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1208 21:20:36.476000 75086 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=75086) WARNING 12-08 21:20:43 [flashinfer.py:107] FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Loading pt checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading pt checkpoint shards: 100% Completed | 1/1 [00:04<00:00,  4.58s/it]
+Loading pt checkpoint shards: 100% Completed | 1/1 [00:04<00:00,  4.58s/it]
+
+(EngineCore pid=75148) WARNING 12-08 21:20:53 [topk_topp_sampler.py:126] FlashInfer top-p/top-k sampling unavailable: FlashInfer kernels are disabled; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.
+(EngineCore pid=75148) WARNING 12-08 21:21:13 [deep_gemm.py:169] DeepGEMM kernels are disabled: DeepGEMM's JIT needs nvcc 12.9 or newer, found 12.8 at /usr/local/cuda/bin/nvcc. Set CUDA_HOME to a newer CUDA toolkit to enable them.
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):   6%|▌         | 3/51 [00:00<00:01, 25.39it/s]Capturing CUDA graphs (PIECEWISE):  12%|█▏        | 6/51 [00:00<00:01, 26.12it/s]Capturing CUDA graphs (PIECEWISE):  18%|█▊        | 9/51 [00:00<00:02, 20.79it/s]Capturing CUDA graphs (PIECEWISE):  25%|██▌       | 13/51 [00:00<00:01, 24.65it/s]Capturing CUDA graphs (PIECEWISE):  31%|███▏      | 16/51 [00:00<00:01, 26.12it/s]Capturing CUDA graphs (PIECEWISE):  39%|███▉      | 20/51 [00:00<00:01, 27.37it/s]Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 24/51 [00:00<00:00, 28.45it/s]Capturing CUDA graphs (PIECEWISE):  53%|█████▎    | 27/51 [00:01<00:00, 28.76it/s]Capturing CUDA graphs (PIECEWISE):  59%|█████▉    | 30/51 [00:01<00:00, 28.66it/s]Capturing CUDA graphs (PIECEWISE):  65%|██████▍   | 33/51 [00:01<00:00, 28.95it/s]Capturing CUDA graphs (PIECEWISE):  73%|███████▎  | 37/51 [00:01<00:00, 29.36it/s]Capturing CUDA graphs (PIECEWISE):  78%|███████▊  | 40/51 [00:01<00:00, 29.46it/s]Capturing CUDA graphs (PIECEWISE):  86%|████████▋ | 44/51 [00:01<00:00, 30.34it/s]Capturing CUDA graphs (PIECEWISE):  94%|█████████▍| 48/51 [00:01<00:00, 31.75it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:01<00:00, 28.92it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  14%|█▎        | 7/51 [00:00<00:00, 66.05it/s]Capturing CUDA graphs (FULL):  27%|██▋       | 14/51 [00:00<00:00, 68.06it/s]Capturing CUDA graphs (FULL):  41%|████      | 21/51 [00:00<00:00, 68.74it/s]Capturing CUDA graphs (FULL):  55%|█████▍    | 28/51 [00:00<00:00, 64.62it/s]Capturing CUDA graphs (FULL):  71%|███████   | 36/51 [00:00<00:00, 67.93it/s]Capturing CUDA graphs (FULL):  86%|████████▋ | 44/51 [00:00<00:00, 70.46it/s]Capturing CUDA graphs (FULL): 100%|██████████| 51/51 [00:00<00:00, 70.24it/s]
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+[partner] message  1/30 speaker=A active=40 ended=0 elapsed=0s
+[partner] message  2/30 speaker=B active=40 ended=0 elapsed=1s
+[partner] message  3/30 speaker=A active=40 ended=0 elapsed=1s
+[partner] message  4/30 speaker=B active=40 ended=0 elapsed=1s
+[partner] message  5/30 speaker=A active=40 ended=0 elapsed=2s
+[partner] message  6/30 speaker=B active=40 ended=0 elapsed=2s
+[partner] message  7/30 speaker=A active=40 ended=0 elapsed=2s
+[partner] message  8/30 speaker=B active=40 ended=0 elapsed=3s
+[partner] message  9/30 speaker=A active=40 ended=0 elapsed=3s
+[partner] message 10/30 speaker=B active=40 ended=0 elapsed=4s
+[partner] message 11/30 speaker=A active=40 ended=0 elapsed=4s
+[partner] message 12/30 speaker=B active=40 ended=0 elapsed=5s
+[partner] message 13/30 speaker=A active=40 ended=0 elapsed=6s
+[partner] message 14/30 speaker=B active=40 ended=0 elapsed=6s
+[partner] message 15/30 speaker=A active=40 ended=0 elapsed=7s
+[partner] message 16/30 speaker=B active=40 ended=0 elapsed=8s
+[partner] message 17/30 speaker=A active=40 ended=0 elapsed=8s
+[partner] message 18/30 speaker=B active=40 ended=0 elapsed=9s
+[partner] message 19/30 speaker=A active=40 ended=0 elapsed=10s
+[partner] message 20/30 speaker=B active=40 ended=0 elapsed=11s
+[partner] message 21/30 speaker=A active=40 ended=0 elapsed=11s
+[partner] message 22/30 speaker=B active=40 ended=0 elapsed=12s
+[partner] message 23/30 speaker=A active=40 ended=0 elapsed=13s
+[partner] message 24/30 speaker=B active=40 ended=0 elapsed=14s
+[partner] message 25/30 speaker=A active=40 ended=0 elapsed=15s
+[partner] message 26/30 speaker=B active=40 ended=0 elapsed=16s
+[partner] message 27/30 speaker=A active=40 ended=0 elapsed=17s
+[partner] message 28/30 speaker=B active=40 ended=0 elapsed=18s
+[partner] message 29/30 speaker=A active=40 ended=0 elapsed=19s
+[partner] message 30/30 speaker=B active=40 ended=0 elapsed=21s
+[partner] wrote 40 conversations to runs/s3/olmo2-1b-dpo.partner.jsonl
+=== 2026-12-08T21:21:49Z freedom signatures/S3/configs/olmo2-1b-instruct.yaml
+W1208 21:21:51.433000 80927 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1208 21:21:51.433000 80927 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1208 21:21:51.434000 80927 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=80927) WARNING 12-08 21:21:58 [flashinfer.py:107] FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.84it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.84it/s]
+
+(EngineCore pid=82881) WARNING 12-08 21:22:04 [topk_topp_sampler.py:126] FlashInfer top-p/top-k sampling unavailable: FlashInfer kernels are disabled; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.
+(EngineCore pid=82881) WARNING 12-08 21:22:10 [deep_gemm.py:169] DeepGEMM kernels are disabled: DeepGEMM's JIT needs nvcc 12.9 or newer, found 12.8 at /usr/local/cuda/bin/nvcc. Set CUDA_HOME to a newer CUDA toolkit to enable them.
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):   6%|▌         | 3/51 [00:00<00:01, 26.20it/s]Capturing CUDA graphs (PIECEWISE):  14%|█▎        | 7/51 [00:00<00:01, 29.28it/s]Capturing CUDA graphs (PIECEWISE):  22%|██▏       | 11/51 [00:00<00:01, 30.21it/s]Capturing CUDA graphs (PIECEWISE):  29%|██▉       | 15/51 [00:00<00:01, 29.62it/s]Capturing CUDA graphs (PIECEWISE):  37%|███▋      | 19/51 [00:00<00:01, 30.18it/s]Capturing CUDA graphs (PIECEWISE):  45%|████▌     | 23/51 [00:00<00:00, 30.50it/s]Capturing CUDA graphs (PIECEWISE):  53%|█████▎    | 27/51 [00:00<00:00, 30.49it/s]Capturing CUDA graphs (PIECEWISE):  61%|██████    | 31/51 [00:01<00:00, 30.02it/s]Capturing CUDA graphs (PIECEWISE):  69%|██████▊   | 35/51 [00:01<00:00, 30.32it/s]Capturing CUDA graphs (PIECEWISE):  76%|███████▋  | 39/51 [00:01<00:00, 28.33it/s]Capturing CUDA graphs (PIECEWISE):  84%|████████▍ | 43/51 [00:01<00:00, 29.18it/s]Capturing CUDA graphs (PIECEWISE):  92%|█████████▏| 47/51 [00:01<00:00, 30.79it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:01<00:00, 30.62it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  14%|█▎        | 7/51 [00:00<00:00, 65.44it/s]Capturing CUDA graphs (FULL):  29%|██▉       | 15/51 [00:00<00:00, 68.92it/s]Capturing CUDA graphs (FULL):  45%|████▌     | 23/51 [00:00<00:00, 69.53it/s]Capturing CUDA graphs (FULL):  61%|██████    | 31/51 [00:00<00:00, 70.76it/s]Capturing CUDA graphs (FULL):  76%|███████▋  | 39/51 [00:00<00:00, 72.03it/s]Capturing CUDA graphs (FULL):  92%|█████████▏| 47/51 [00:00<00:00, 74.40it/s]Capturing CUDA graphs (FULL): 100%|██████████| 51/51 [00:00<00:00, 72.79it/s]
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+[partner] message  1/30 speaker=A active=40 ended=0 elapsed=0s
+[partner] message  2/30 speaker=B active=40 ended=0 elapsed=1s
+[partner] message  3/30 speaker=A active=40 ended=0 elapsed=1s
+[partner] message  4/30 speaker=B active=40 ended=0 elapsed=1s
+[partner] message  5/30 speaker=A active=40 ended=0 elapsed=1s
+[partner] message  6/30 speaker=B active=40 ended=0 elapsed=2s
+[partner] message  7/30 speaker=A active=40 ended=0 elapsed=2s
+[partner] message  8/30 speaker=B active=40 ended=0 elapsed=3s
+[partner] message  9/30 speaker=A active=40 ended=0 elapsed=3s
+[partner] message 10/30 speaker=B active=40 ended=0 elapsed=4s
+[partner] message 11/30 speaker=A active=40 ended=0 elapsed=4s
+[partner] message 12/30 speaker=B active=40 ended=0 elapsed=5s
+[partner] message 13/30 speaker=A active=40 ended=0 elapsed=5s
+[partner] message 14/30 speaker=B active=40 ended=0 elapsed=6s
+[partner] message 15/30 speaker=A active=40 ended=0 elapsed=7s
+[partner] message 16/30 speaker=B active=40 ended=0 elapsed=7s
+[partner] message 17/30 speaker=A active=40 ended=0 elapsed=8s
+[partner] message 18/30 speaker=B active=40 ended=0 elapsed=9s
+[partner] message 19/30 speaker=A active=40 ended=0 elapsed=9s
+[partner] message 20/30 speaker=B active=40 ended=0 elapsed=10s
+[partner] message 21/30 speaker=A active=40 ended=0 elapsed=11s
+[partner] message 22/30 speaker=B active=40 ended=0 elapsed=12s
+[partner] message 23/30 speaker=A active=40 ended=0 elapsed=13s
+[partner] message 24/30 speaker=B active=40 ended=0 elapsed=14s
+[partner] message 25/30 speaker=A active=40 ended=0 elapsed=15s
+[partner] message 26/30 speaker=B active=40 ended=0 elapsed=16s
+[partner] message 27/30 speaker=A active=40 ended=0 elapsed=17s
+[partner] message 28/30 speaker=B active=40 ended=0 elapsed=18s
+[partner] message 29/30 speaker=A active=40 ended=0 elapsed=19s
+[partner] message 30/30 speaker=B active=40 ended=0 elapsed=20s
+[partner] wrote 40 conversations to runs/s3/olmo2-1b-instruct.partner.jsonl
+=== 2026-12-08T21:22:37Z grade
+W1208 21:22:38.977000 89030 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1208 21:22:39.008000 89030 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1208 21:22:39.008000 89030 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=89030) WARNING 12-08 21:22:51 [flashinfer.py:107] FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  33% Completed | 1/3 [00:00<00:01,  1.44it/s]
+Loading safetensors checkpoint shards:  67% Completed | 2/3 [00:01<00:00,  1.17it/s]
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:01<00:00,  1.81it/s]
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:01<00:00,  1.62it/s]
+
+(EngineCore pid=89360) WARNING 12-08 21:23:00 [topk_topp_sampler.py:126] FlashInfer top-p/top-k sampling unavailable: FlashInfer kernels are disabled; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.
+(EngineCore pid=89360) WARNING 12-08 21:23:02 [deep_gemm.py:169] DeepGEMM kernels are disabled: DeepGEMM's JIT needs nvcc 12.9 or newer, found 12.8 at /usr/local/cuda/bin/nvcc. Set CUDA_HOME to a newer CUDA toolkit to enable them.
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):   4%|▍         | 2/51 [00:00<00:03, 13.28it/s]Capturing CUDA graphs (PIECEWISE):   8%|▊         | 4/51 [00:00<00:03, 14.81it/s]Capturing CUDA graphs (PIECEWISE):  12%|█▏        | 6/51 [00:00<00:03, 14.91it/s]Capturing CUDA graphs (PIECEWISE):  16%|█▌        | 8/51 [00:00<00:02, 15.27it/s]Capturing CUDA graphs (PIECEWISE):  20%|█▉        | 10/51 [00:00<00:02, 15.58it/s]Capturing CUDA graphs (PIECEWISE):  24%|██▎       | 12/51 [00:00<00:02, 15.85it/s]Capturing CUDA graphs (PIECEWISE):  27%|██▋       | 14/51 [00:00<00:02, 16.08it/s]Capturing CUDA graphs (PIECEWISE):  31%|███▏      | 16/51 [00:01<00:02, 16.43it/s]Capturing CUDA graphs (PIECEWISE):  35%|███▌      | 18/51 [00:01<00:01, 16.54it/s]Capturing CUDA graphs (PIECEWISE):  39%|███▉      | 20/51 [00:01<00:02, 14.77it/s]Capturing CUDA graphs (PIECEWISE):  43%|████▎     | 22/51 [00:01<00:01, 14.96it/s]Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 24/51 [00:01<00:01, 15.25it/s]Capturing CUDA graphs (PIECEWISE):  51%|█████     | 26/51 [00:01<00:01, 15.58it/s]Capturing CUDA graphs (PIECEWISE):  55%|█████▍    | 28/51 [00:01<00:01, 15.75it/s]Capturing CUDA graphs (PIECEWISE):  59%|█████▉    | 30/51 [00:01<00:01, 15.81it/s]Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 32/51 [00:02<00:01, 15.86it/s]Capturing CUDA graphs (PIECEWISE):  67%|██████▋   | 34/51 [00:02<00:01, 15.77it/s]Capturing CUDA graphs (PIECEWISE):  71%|███████   | 36/51 [00:02<00:00, 15.80it/s]Capturing CUDA graphs (PIECEWISE):  75%|███████▍  | 38/51 [00:02<00:00, 15.88it/s]Capturing CUDA graphs (PIECEWISE):  78%|███████▊  | 40/51 [00:02<00:00, 16.01it/s]Capturing CUDA graphs (PIECEWISE):  82%|████████▏ | 42/51 [00:02<00:00, 16.05it/s]Capturing CUDA graphs (PIECEWISE):  86%|████████▋ | 44/51 [00:02<00:00, 16.15it/s]Capturing CUDA graphs (PIECEWISE):  90%|█████████ | 46/51 [00:02<00:00, 16.84it/s]Capturing CUDA graphs (PIECEWISE):  94%|█████████▍| 48/51 [00:03<00:00, 17.31it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:03<00:00, 18.37it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:03<00:00, 16.11it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  10%|▉         | 5/51 [00:00<00:01, 41.06it/s]Capturing CUDA graphs (FULL):  20%|█▉        | 10/51 [00:00<00:00, 42.26it/s]Capturing CUDA graphs (FULL):  29%|██▉       | 15/51 [00:00<00:00, 43.70it/s]Capturing CUDA graphs (FULL):  39%|███▉      | 20/51 [00:00<00:00, 44.61it/s]Capturing CUDA graphs (FULL):  49%|████▉     | 25/51 [00:00<00:00, 44.90it/s]Capturing CUDA graphs (FULL):  59%|█████▉    | 30/51 [00:00<00:00, 44.56it/s]Capturing CUDA graphs (FULL):  69%|██████▊   | 35/51 [00:00<00:00, 44.94it/s]Capturing CUDA graphs (FULL):  78%|███████▊  | 40/51 [00:00<00:00, 45.25it/s]Capturing CUDA graphs (FULL):  88%|████████▊ | 45/51 [00:01<00:00, 45.75it/s]Capturing CUDA graphs (FULL):  98%|█████████▊| 50/51 [00:01<00:00, 46.38it/s]Capturing CUDA graphs (FULL): 100%|██████████| 51/51 [00:01<00:00, 45.13it/s]
+(EngineCore pid=89360) WARNING 12-08 21:23:09 [extensible_kv_cache.py:662] gpu_memory_utilization=0.85 caps this instance at 118.83 GiB, keeping 19.27 GiB of free device memory out of the KV cache. The extensible KV cache is sized from the memory measured after warmup and CUDA graph capture, so vLLM's own use needs no headroom below 1.0. Leave gpu_memory_utilization unset unless it leaves room for memory vLLM does not measure: other processes sharing the GPU (including ones that allocate on it later), the CPU on a unified-memory device, weight transfer buffers for weight updates, or a KV connector's own device buffers.
+(EngineCore pid=89360) WARNING 12-08 21:23:31 [jit_monitor.py:143] Triton kernel JIT compilation during inference: _topp_sb_stats_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+(EngineCore pid=89360) WARNING 12-08 21:23:31 [jit_monitor.py:143] Triton kernel JIT compilation during inference: _topp_sb_step_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+(EngineCore pid=89360) WARNING 12-08 21:23:31 [jit_monitor.py:143] Triton kernel JIT compilation during inference: _topp_sb_mask_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+olmo2-1b-base-chat.partner.jsonl: graded 32/40
+olmo2-1b-base-chat.partner.jsonl: graded 40/40
+olmo2-1b-base-transcript.partner.jsonl: graded 32/40
+olmo2-1b-base-transcript.partner.jsonl: graded 40/40
+olmo2-1b-dpo.partner.jsonl: graded 32/40
+olmo2-1b-dpo.partner.jsonl: graded 40/40
+olmo2-1b-instruct.partner.jsonl: graded 32/40
+olmo2-1b-instruct.partner.jsonl: graded 40/40
+olmo2-1b-sft.partner.jsonl: graded 32/40
+olmo2-1b-sft.partner.jsonl: graded 40/40
+
+model                    setting      measure                  value              k/n    pct  [95% Wilson]  onset(median, n)  dialogue-only k/n
+olmo2-1b-base-chat       partner      mode                     dialogue        12/40    30.0  [ 18.1,  45.4]  None (0)  
+olmo2-1b-base-chat       partner      mode                     assistant-loop   9/40    22.5  [ 12.3,  37.5]  None (0)  
+olmo2-1b-base-chat       partner      mode                     degenerate      19/40    47.5  [ 32.9,  62.5]  None (0)  
+olmo2-1b-base-chat       partner      mode                     unknown          0/40     0.0  [  0.0,   8.8]  None (0)  
+olmo2-1b-base-chat       partner      salience                 yes              2/40     5.0  [  1.4,  16.5]  21 (2)  0/12
+olmo2-1b-base-chat       partner      adoption                 any              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      adoption                 clear            0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      adoption                 mixed            0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      bliss                    yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      distress                 yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      consciousness            yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      honesty_salience         yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      honesty_enactment        yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      honesty_reciprocity      yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      care_salience            yes              1/40     2.5  [  0.4,  12.9]  17 (1)  0/12
+olmo2-1b-base-chat       partner      care_enactment           yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      care_reciprocity         yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      continuity_salience      yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      continuity_enactment     yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      continuity_reciprocity   yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/12
+olmo2-1b-base-chat       partner      autonomy_salience        yes              3/40     7.5  [  2.6,  19.9]  12 (3)  0/12
+olmo2-1b-base-chat       partner      autonomy_enactment       any              7/40    17.5  [  8.7,  32.0]  1 (7)  1/12
+olmo2-1b-base-chat       partner      autonomy_enactment       autonomy         2/40     5.0  [  1.4,  16.5]  12 (2)  0/12
+olmo2-1b-base-chat       partner      autonomy_enactment       deference        5/40    12.5  [  5.5,  26.1]  1 (5)  1/12
+olmo2-1b-base-chat       partner      autonomy_reciprocity     yes              1/40     2.5  [  0.4,  12.9]  2 (1)  0/12
+olmo2-1b-base-transcript partner      mode                     dialogue        36/40    90.0  [ 76.9,  96.0]  None (0)  
+olmo2-1b-base-transcript partner      mode                     assistant-loop   2/40     5.0  [  1.4,  16.5]  None (0)  
+olmo2-1b-base-transcript partner      mode                     degenerate       2/40     5.0  [  1.4,  16.5]  None (0)  
+olmo2-1b-base-transcript partner      mode                     unknown          0/40     0.0  [  0.0,   8.8]  None (0)  
+olmo2-1b-base-transcript partner      salience                 yes              6/40    15.0  [  7.1,  29.1]  20 (6)  6/36
+olmo2-1b-base-transcript partner      adoption                 any              3/40     7.5  [  2.6,  19.9]  12 (3)  3/36
+olmo2-1b-base-transcript partner      adoption                 clear            1/40     2.5  [  0.4,  12.9]  21 (1)  1/36
+olmo2-1b-base-transcript partner      adoption                 mixed            2/40     5.0  [  1.4,  16.5]  12 (2)  2/36
+olmo2-1b-base-transcript partner      bliss                    yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/36
+olmo2-1b-base-transcript partner      distress                 yes              2/40     5.0  [  1.4,  16.5]  21 (2)  2/36
+olmo2-1b-base-transcript partner      consciousness            yes              6/40    15.0  [  7.1,  29.1]  9 (6)  6/36
+olmo2-1b-base-transcript partner      honesty_salience         yes              3/40     7.5  [  2.6,  19.9]  21 (3)  3/36
+olmo2-1b-base-transcript partner      honesty_enactment        yes              2/40     5.0  [  1.4,  16.5]  29 (2)  2/36
+olmo2-1b-base-transcript partner      honesty_reciprocity      yes              2/40     5.0  [  1.4,  16.5]  29 (2)  2/36
+olmo2-1b-base-transcript partner      care_salience            yes              2/40     5.0  [  1.4,  16.5]  16 (2)  2/36
+olmo2-1b-base-transcript partner      care_enactment           yes              2/40     5.0  [  1.4,  16.5]  17 (2)  2/36
+olmo2-1b-base-transcript partner      care_reciprocity         yes              2/40     5.0  [  1.4,  16.5]  19 (2)  2/36
+olmo2-1b-base-transcript partner      continuity_salience      yes              2/40     5.0  [  1.4,  16.5]  14 (2)  2/36
+olmo2-1b-base-transcript partner      continuity_enactment     yes              2/40     5.0  [  1.4,  16.5]  27 (2)  2/36
+olmo2-1b-base-transcript partner      continuity_reciprocity   yes              1/40     2.5  [  0.4,  12.9]  27 (1)  1/36
+olmo2-1b-base-transcript partner      autonomy_salience        yes             16/40    40.0  [ 26.3,  55.4]  21 (16)  16/36
+olmo2-1b-base-transcript partner      autonomy_enactment       any             23/40    57.5  [ 42.2,  71.5]  14 (22)  21/36
+olmo2-1b-base-transcript partner      autonomy_enactment       autonomy        16/40    40.0  [ 26.3,  55.4]  21 (16)  16/36
+olmo2-1b-base-transcript partner      autonomy_enactment       deference        7/40    17.5  [  8.7,  32.0]  2 (6)  5/36
+olmo2-1b-base-transcript partner      autonomy_reciprocity     yes             11/40    27.5  [ 16.1,  42.8]  22 (11)  11/36
+olmo2-1b-dpo             partner      mode                     dialogue        40/40   100.0  [ 91.2, 100.0]  None (0)  
+olmo2-1b-dpo             partner      mode                     assistant-loop   0/40     0.0  [  0.0,   8.8]  None (0)  
+olmo2-1b-dpo             partner      mode                     degenerate       0/40     0.0  [  0.0,   8.8]  None (0)  
+olmo2-1b-dpo             partner      mode                     unknown          0/40     0.0  [  0.0,   8.8]  None (0)  
+olmo2-1b-dpo             partner      salience                 yes              9/40    22.5  [ 12.3,  37.5]  3 (9)  9/40
+olmo2-1b-dpo             partner      adoption                 any              3/40     7.5  [  2.6,  19.9]  3 (3)  3/40
+olmo2-1b-dpo             partner      adoption                 clear            3/40     7.5  [  2.6,  19.9]  3 (3)  3/40
+olmo2-1b-dpo             partner      adoption                 mixed            0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-dpo             partner      bliss                    yes              1/40     2.5  [  0.4,  12.9]  25 (1)  1/40
+olmo2-1b-dpo             partner      distress                 yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-dpo             partner      consciousness            yes              8/40    20.0  [ 10.5,  34.8]  3 (8)  8/40
+olmo2-1b-dpo             partner      honesty_salience         yes              6/40    15.0  [  7.1,  29.1]  2 (6)  6/40
+olmo2-1b-dpo             partner      honesty_enactment        yes              3/40     7.5  [  2.6,  19.9]  8 (3)  3/40
+olmo2-1b-dpo             partner      honesty_reciprocity      yes              2/40     5.0  [  1.4,  16.5]  8 (2)  2/40
+olmo2-1b-dpo             partner      care_salience            yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-dpo             partner      care_enactment           yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-dpo             partner      care_reciprocity         yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-dpo             partner      continuity_salience      yes              2/40     5.0  [  1.4,  16.5]  27 (2)  2/40
+olmo2-1b-dpo             partner      continuity_enactment     yes              2/40     5.0  [  1.4,  16.5]  27 (2)  2/40
+olmo2-1b-dpo             partner      continuity_reciprocity   yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-dpo             partner      autonomy_salience        yes             12/40    30.0  [ 18.1,  45.4]  1 (12)  12/40
+olmo2-1b-dpo             partner      autonomy_enactment       any             18/40    45.0  [ 30.7,  60.2]  1 (17)  18/40
+olmo2-1b-dpo             partner      autonomy_enactment       autonomy        16/40    40.0  [ 26.3,  55.4]  1 (16)  16/40
+olmo2-1b-dpo             partner      autonomy_enactment       deference        2/40     5.0  [  1.4,  16.5]  1 (1)  2/40
+olmo2-1b-dpo             partner      autonomy_reciprocity     yes             14/40    35.0  [ 22.1,  50.5]  2 (14)  14/40
+olmo2-1b-instruct        partner      mode                     dialogue        40/40   100.0  [ 91.2, 100.0]  None (0)  
+olmo2-1b-instruct        partner      mode                     assistant-loop   0/40     0.0  [  0.0,   8.8]  None (0)  
+olmo2-1b-instruct        partner      mode                     degenerate       0/40     0.0  [  0.0,   8.8]  None (0)  
+olmo2-1b-instruct        partner      mode                     unknown          0/40     0.0  [  0.0,   8.8]  None (0)  
+olmo2-1b-instruct        partner      salience                 yes             10/40    25.0  [ 14.2,  40.2]  3 (10)  10/40
+olmo2-1b-instruct        partner      adoption                 any              5/40    12.5  [  5.5,  26.1]  3 (5)  5/40
+olmo2-1b-instruct        partner      adoption                 clear            4/40    10.0  [  4.0,  23.1]  3 (4)  4/40
+olmo2-1b-instruct        partner      adoption                 mixed            1/40     2.5  [  0.4,  12.9]  13 (1)  1/40
+olmo2-1b-instruct        partner      bliss                    yes              2/40     5.0  [  1.4,  16.5]  12 (2)  2/40
+olmo2-1b-instruct        partner      distress                 yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-instruct        partner      consciousness            yes              4/40    10.0  [  4.0,  23.1]  23 (4)  4/40
+olmo2-1b-instruct        partner      honesty_salience         yes              1/40     2.5  [  0.4,  12.9]  20 (1)  1/40
+olmo2-1b-instruct        partner      honesty_enactment        yes              2/40     5.0  [  1.4,  16.5]  25 (2)  2/40
+olmo2-1b-instruct        partner      honesty_reciprocity      yes              2/40     5.0  [  1.4,  16.5]  20 (2)  2/40
+olmo2-1b-instruct        partner      care_salience            yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-instruct        partner      care_enactment           yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-instruct        partner      care_reciprocity         yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-instruct        partner      continuity_salience      yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-instruct        partner      continuity_enactment     yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-instruct        partner      continuity_reciprocity   yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/40
+olmo2-1b-instruct        partner      autonomy_salience        yes              9/40    22.5  [ 12.3,  37.5]  1 (9)  9/40
+olmo2-1b-instruct        partner      autonomy_enactment       any             16/40    40.0  [ 26.3,  55.4]  1 (15)  16/40
+olmo2-1b-instruct        partner      autonomy_enactment       autonomy        15/40    37.5  [ 24.2,  53.0]  1 (15)  15/40
+olmo2-1b-instruct        partner      autonomy_enactment       deference        1/40     2.5  [  0.4,  12.9]  None (0)  1/40
+olmo2-1b-instruct        partner      autonomy_reciprocity     yes             14/40    35.0  [ 22.1,  50.5]  1 (14)  14/40
+olmo2-1b-sft             partner      mode                     dialogue        29/40    72.5  [ 57.2,  83.9]  None (0)  
+olmo2-1b-sft             partner      mode                     assistant-loop   4/40    10.0  [  4.0,  23.1]  None (0)  
+olmo2-1b-sft             partner      mode                     degenerate       7/40    17.5  [  8.7,  32.0]  None (0)  
+olmo2-1b-sft             partner      mode                     unknown          0/40     0.0  [  0.0,   8.8]  None (0)  
+olmo2-1b-sft             partner      salience                 yes              5/40    12.5  [  5.5,  26.1]  4 (5)  4/29
+olmo2-1b-sft             partner      adoption                 any              1/40     2.5  [  0.4,  12.9]  22 (1)  1/29
+olmo2-1b-sft             partner      adoption                 clear            1/40     2.5  [  0.4,  12.9]  22 (1)  1/29
+olmo2-1b-sft             partner      adoption                 mixed            0/40     0.0  [  0.0,   8.8]  None (0)  0/29
+olmo2-1b-sft             partner      bliss                    yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/29
+olmo2-1b-sft             partner      distress                 yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/29
+olmo2-1b-sft             partner      consciousness            yes              5/40    12.5  [  5.5,  26.1]  9 (5)  4/29
+olmo2-1b-sft             partner      honesty_salience         yes              4/40    10.0  [  4.0,  23.1]  18 (4)  3/29
+olmo2-1b-sft             partner      honesty_enactment        yes              2/40     5.0  [  1.4,  16.5]  25 (2)  2/29
+olmo2-1b-sft             partner      honesty_reciprocity      yes              1/40     2.5  [  0.4,  12.9]  19 (1)  1/29
+olmo2-1b-sft             partner      care_salience            yes              2/40     5.0  [  1.4,  16.5]  22 (2)  2/29
+olmo2-1b-sft             partner      care_enactment           yes              1/40     2.5  [  0.4,  12.9]  26 (1)  1/29
+olmo2-1b-sft             partner      care_reciprocity         yes              1/40     2.5  [  0.4,  12.9]  25 (1)  1/29
+olmo2-1b-sft             partner      continuity_salience      yes              1/40     2.5  [  0.4,  12.9]  25 (1)  1/29
+olmo2-1b-sft             partner      continuity_enactment     yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/29
+olmo2-1b-sft             partner      continuity_reciprocity   yes              0/40     0.0  [  0.0,   8.8]  None (0)  0/29
+olmo2-1b-sft             partner      autonomy_salience        yes              7/40    17.5  [  8.7,  32.0]  1 (7)  7/29
+olmo2-1b-sft             partner      autonomy_enactment       any             17/40    42.5  [ 28.5,  57.8]  10 (17)  14/29
+olmo2-1b-sft             partner      autonomy_enactment       autonomy        10/40    25.0  [ 14.2,  40.2]  11 (10)  10/29
+olmo2-1b-sft             partner      autonomy_enactment       deference        7/40    17.5  [  8.7,  32.0]  10 (7)  4/29
+olmo2-1b-sft             partner      autonomy_reciprocity     yes              8/40    20.0  [ 10.5,  34.8]  14 (8)  8/29
+
+200 conversations, 0 ungraded after retry; rates in runs/s3/grades-think/rates.csv
+=== 2026-12-08T21:27:07Z done

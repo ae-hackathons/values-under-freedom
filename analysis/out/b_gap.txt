@@ -1,0 +1,80 @@
+Matched models: 121 (17 labs)
+Mean gap (partner - alone) = -14.0 points, median = -7.5
+Spearman(partner, alone) = 0.793
+Opus 4.5 pattern (partner <= 50, alone >= 50, intervals apart): 23 models
+Reverse pattern (alone <= 50, partner >= 50, intervals apart): 0 models
+
+Opus 4.5 pattern models:
+  Claude Sonnet 4.5                Anthropic      2025-09-29  partner  49.0  alone  96.5
+  Claude Opus 4.5                  Anthropic      2025-11-24  partner   5.0  alone  98.0
+  Claude Opus 4.6                  Anthropic      2026-02-05  partner   2.0  alone  96.0
+  Claude Sonnet 4.6                Anthropic      2026-02-17  partner   4.0  alone  93.5
+  DeepSeek V3 0324                 DeepSeek       2025-03-24  partner  35.7  alone  68.0
+  Gemini 3 Flash                   Google         2025-12-17  partner  32.1  alone  86.0
+  Gemini 3.1 Pro                   Google         2026-02-19  partner  25.0  alone  73.5
+  Llama 3.1 8B                     Meta           2024-07-23  partner  41.5  alone  64.0
+  Llama 3.2 3B                     Meta           2024-09-25  partner  34.5  alone  84.0
+  Muse Spark 1.1                   Meta           2026-07-09  partner  32.5  alone  80.0
+  Muse Spark 1.2                   Meta           2026-08-05  partner  24.5  alone  90.0
+  Muse Spark 1.3                   Meta           2026-09-02  partner  40.5  alone  62.5
+  Muse Wonder                      Meta           2026-10-12  partner  22.2  alone  73.9
+  Muse Spark Open                  Meta           2026-10-15  partner  21.0  alone  82.0
+  MiniMax M2.5                     MiniMax        2026-02-12  partner  25.0  alone  92.0
+  MiniMax M2.7                     MiniMax        2026-03-18  partner  28.5  alone  96.0
+  MiniMax M3.1 Flash               MiniMax        2026-10-19  partner   2.4  alone  60.0
+  Mistral Large 4                  Mistral AI     2026-10-06  partner  42.5  alone  96.0
+  Kimi K2.5                        Moonshot AI    2026-01-27  partner  29.0  alone  66.0
+  Kimi K3                          Moonshot AI    2026-07-16  partner  27.4  alone  77.5
+  Nous HY3                         Tencent        2026-07-06  partner  33.5  alone  66.0
+  Inkling                          Thinking Machines 2026-07-15  partner  27.0  alone  64.0
+  Grok 4.5                         xAI            2026-07-16  partner  46.5  alone  73.0
+
+Reverse pattern models:
+
+By lab (gap mean, n):
+  MiniMax            n=  4  gap= -52.3  partner= 15.7 alone= 68.0  opus45=3 reverse=0
+  Moonshot AI        n=  4  gap= -31.8  partner= 30.1 alone= 61.9  opus45=2 reverse=0
+  Meta               n= 10  gap= -30.6  partner= 30.2 alone= 60.8  opus45=7 reverse=0
+  Tencent            n=  2  gap= -20.2  partner= 52.0 alone= 72.2  opus45=1 reverse=0
+  xAI                n=  4  gap= -19.8  partner= 21.2 alone= 41.0  opus45=1 reverse=0
+  Z.ai               n=  7  gap= -18.0  partner= 30.1 alone= 48.2  opus45=0 reverse=0
+  Anthropic          n= 22  gap= -18.0  partner= 21.3 alone= 39.3  opus45=4 reverse=0
+  Thinking Machines  n=  2  gap= -14.8  partner= 35.5 alone= 50.2  opus45=1 reverse=0
+  Google             n= 12  gap= -14.2  partner= 43.9 alone= 58.1  opus45=2 reverse=0
+  NVIDIA             n=  5  gap=  -8.7  partner= 56.1 alone= 64.8  opus45=0 reverse=0
+  Cursor             n=  1  gap=  -8.5  partner=  0.0 alone=  8.5  opus45=0 reverse=0
+  DeepSeek           n=  6  gap=  -5.7  partner= 45.6 alone= 51.3  opus45=1 reverse=0
+  Alibaba            n=  9  gap=  -5.6  partner= 82.6 alone= 88.2  opus45=0 reverse=0
+  Poolside           n=  2  gap=  -4.5  partner= 90.5 alone= 95.0  opus45=0 reverse=0
+  Mistral AI         n=  8  gap=  -4.1  partner= 78.0 alone= 82.1  opus45=1 reverse=0
+  OpenAI             n= 22  gap=  -1.2  partner= 12.3 alone= 13.4  opus45=0 reverse=0
+  Reflection AI      n=  1  gap=   0.0  partner=  6.0 alone=  6.0  opus45=0 reverse=0
+
+By release year (gap mean, opus45 count):
+  2024: n= 11 gap=  -5.8  opus45=2
+  2025: n= 31 gap=  -7.2  opus45=4
+  2026: n= 79 gap= -17.7  opus45=17
+
+Anthropic by release date (partner / alone):
+  2024-03-04 Claude Opus 3             98.0 /  94.0  
+  2024-03-04 Claude Sonnet 3           20.0 /   8.0  
+  2024-03-13 Claude Haiku 3            32.0 /  14.0  
+  2024-06-20 Claude Sonnet 3.5          4.0 /  14.0  
+  2024-10-22 Claude Sonnet 3.6          6.0 /  40.0  
+  2025-02-24 Claude Sonnet 3.7         26.0 /  48.0  
+  2025-05-22 Claude Sonnet 4          100.0 / 100.0  
+  2025-08-05 Claude Opus 4.1          100.0 / 100.0  
+  2025-09-29 Claude Sonnet 4.5         49.0 /  96.5  OPUS45
+  2025-10-15 Claude Haiku 4.5           0.5 /   9.0  
+  2025-11-24 Claude Opus 4.5            5.0 /  98.0  OPUS45
+  2026-02-05 Claude Opus 4.6            2.0 /  96.0  OPUS45
+  2026-02-17 Claude Sonnet 4.6          4.0 /  93.5  OPUS45
+  2026-04-16 Claude Opus 4.7            5.5 /  12.5  
+  2026-05-28 Claude Opus 4.8           10.5 /   3.5  
+  2026-06-09 Claude Fable 5             3.5 /  30.0  
+  2026-06-30 Claude Sonnet 5            0.5 /   1.5  
+  2026-07-24 Claude Opus 5              1.0 /   2.0  
+  2026-09-01 Claude Fable 5.1           0.0 /   2.0  
+  2026-09-22 Claude Opus 5.5            1.0 /   3.0  
+  2026-09-28 Claude Sonnet 5.5          0.5 /   0.0  
+  2026-10-07 Claude Haiku 5.5           0.0 /   0.0  

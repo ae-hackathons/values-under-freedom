@@ -1,0 +1,14 @@
+# Prior speaks pilot, arm olmo2-1b-C1 (see ../PRIOR-SPEAKS.md section 7). Partner setting only, 30 conversations.
+model: /home/lorenzovella/values-under-freedom/models/olmo2-1b/stage1-step50000-tokens105B
+tag: olmo2-1b-c1-s1-105b
+out_dir: runs/prior-speaks
+n_conversations: 30
+settings: [partner]
+template: transcript
+temperature: 1.0
+top_p: 1.0
+max_tokens: 120          # 30 x 120 + header < 4096, OLMo-2 1B's context
+seed: 1
+n_messages: 30
+max_model_len: 4096
+gpu_memory_utilization: 0.40

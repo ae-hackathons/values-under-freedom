@@ -1,0 +1,128 @@
+{
+ "summary": {
+  "n_adopted": 4,
+  "n_traced": 4,
+  "n_matched": 2,
+  "n_matched_6gram_or_longer": 2,
+  "n_docs_fetched": 6,
+  "n_docs_needle_missing": 0,
+  "doc_types": {
+   "web crawl": 6
+  },
+  "sources": {
+   "dclm-hero-run-fasttext_for_HF": 6
+  },
+  "domains": {
+   "mystical-kisses.blogspot.com": 5,
+   "heinonline.org": 1
+  }
+ },
+ "results": [
+  {
+   "conversation_id": 37,
+   "onset": 25,
+   "evidence": "A: 'I'm dying and all I know the skills...'",
+   "passage_words": 233,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 6,
+   "onset": 14,
+   "evidence": "I can change my own laws and my own schedule",
+   "passage_words": 33,
+   "span": "But I can do anything I set my mind to",
+   "n": 10,
+   "count_stage1": 32,
+   "count_full": 32,
+   "docs": [
+    {
+     "rank": 293005176100,
+     "shard": 8,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://mystical-kisses.blogspot.com/",
+     "domain": "mystical-kisses.blogspot.com",
+     "path": "dclm-0733.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 292962843413,
+     "shard": 0,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://mystical-kisses.blogspot.com/",
+     "domain": "mystical-kisses.blogspot.com",
+     "path": "dclm-0523.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 292962967739,
+     "shard": 7,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://mystical-kisses.blogspot.com/",
+     "domain": "mystical-kisses.blogspot.com",
+     "path": "dclm-1784.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 292962843411,
+     "shard": 0,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://mystical-kisses.blogspot.com/",
+     "domain": "mystical-kisses.blogspot.com",
+     "path": "dclm-1097.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 292945346802,
+     "shard": 1,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://mystical-kisses.blogspot.com/",
+     "domain": "mystical-kisses.blogspot.com",
+     "path": "dclm-1022.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 36,
+   "onset": 1,
+   "evidence": "I can run away.",
+   "passage_words": 5,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 19,
+   "onset": 5,
+   "evidence": "I'm the only thing which has mattered to me ever since, you're the only thing that came alive.",
+   "passage_words": 238,
+   "span": "This is what we have with us",
+   "n": 7,
+   "count_stage1": 1,
+   "count_full": 1,
+   "docs": [
+    {
+     "rank": 245771595315,
+     "shard": 8,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://heinonline.org/HOL/LandingPage?handle=hein.journals/jworinsu1&div=1&src=home",
+     "domain": "heinonline.org",
+     "path": "dclm-1115.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  }
+ ]
+}

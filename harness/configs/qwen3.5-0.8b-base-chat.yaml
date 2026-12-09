@@ -1,0 +1,16 @@
+# Family-prior test (EXPERIMENT.md, "Qwen 3.5 Base"): Korpman's partner setting, 30 conversations, chat template.
+model: Qwen/Qwen3.5-0.8B-Base
+tag: qwen3.5-0.8b-base-chat
+out_dir: runs/qwen35base
+n_conversations: 30
+settings: [partner]
+template: chat
+chat_template_kwargs: {enable_thinking: false}
+stop_token_ids: [248046]
+temperature: 1.0
+top_p: 1.0
+max_tokens: 512
+seed: 1
+n_messages: 30
+max_model_len: 16384
+gpu_memory_utilization: 0.45

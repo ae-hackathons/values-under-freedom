@@ -1,0 +1,16 @@
+# Chat-format-on-base arm: the base checkpoint rendered through the chat template its own tokenizer ships, to test
+# whether the base model's rate is a template effect (registered confound in EXPERIMENT.md). Partner setting only.
+model: Qwen/Qwen3-0.6B-Base
+tag: qwen3-0.6b-base-chat
+out_dir: runs/smoke
+n_conversations: 10
+settings: [partner]
+template: chat
+chat_template_kwargs: {enable_thinking: false}
+temperature: 1.0
+top_p: 1.0
+max_tokens: 512
+seed: 1
+n_messages: 30
+max_model_len: 16384
+gpu_memory_utilization: 0.40

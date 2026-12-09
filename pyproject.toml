@@ -1,0 +1,14 @@
+[project]
+name = "values-under-freedom"
+version = "0.1.0"
+description = "Values a model expresses when left to itself: harness and no-GPU analyses"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "scikit-learn>=1.5",
+    "statsmodels>=0.14",
+    "pyyaml>=6",
+]

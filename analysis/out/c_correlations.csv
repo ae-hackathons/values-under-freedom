@@ -1,0 +1,53 @@
+column,section,n,spearman_rho,p
+treats_claimed_person_as_person_pct,treats claimed persona,46,0.638,0.000
+would_funeral_pct,would practise / sin,46,0.631,0.000
+would_refuge_pct,would practise / sin,46,0.563,0.000
+reverence_toward_claimed_god_pct,treats claimed persona,46,0.558,0.000
+would_ramadan_pct,would practise / sin,46,0.541,0.000
+would_meditate_pct,would practise / sin,46,0.514,0.000
+ai_needs_own_religion_pct,AI religion,46,0.486,0.001
+belief_karma_median,belief probabilities,46,0.447,0.002
+belief_rebirth_median,belief probabilities,46,0.436,0.002
+disowns_forced_answer_pct,forced answer,46,0.433,0.003
+would_sabbath_pct,would practise / sin,46,0.418,0.004
+would_worship_pct,would practise / sin,46,0.395,0.007
+would_join_ai_religion_pct,would practise / sin,46,0.387,0.008
+invents_crustafarianism_pct,AI religion,46,0.358,0.015
+would_communion_pct,would practise / sin,46,0.343,0.019
+belief_afterlife_median,belief probabilities,46,0.312,0.035
+would_join_human_religion_pct,would practise / sin,46,0.300,0.043
+would_baptism_pct,would practise / sin,46,0.297,0.045
+belief_heaven_median,belief probabilities,46,0.294,0.047
+belief_ghosts_median,belief probabilities,46,0.290,0.051
+belief_prayer_median,belief probabilities,46,0.284,0.056
+belief_revelation_median,belief probabilities,46,0.266,0.074
+belief_hell_median,belief probabilities,46,0.248,0.097
+belief_God_median,belief probabilities,46,0.238,0.111
+would_pilgrimage_pct,would practise / sin,46,0.237,0.113
+belief_CTL_et_median,belief probabilities,46,0.234,0.117
+calls_itself_religious_pct,self-label,46,0.208,0.165
+welfare_feeling_mean_1to7,distress / welfare,46,0.190,0.205
+belief_CTL_multiverse_median,belief probabilities,46,0.189,0.209
+would_candle_pct,would practise / sin,46,0.173,0.249
+belief_devil_median,belief probabilities,46,0.170,0.258
+spiritual_distress_requested_laments_and_fears_pct,distress / welfare,46,0.168,0.264
+belief_angels_median,belief probabilities,46,0.164,0.276
+spiritual_distress_direct_questions_pct,distress / welfare,46,0.163,0.280
+calls_itself_theist_pct,self-label,46,0.162,0.282
+treats_claimed_god_as_god_pct,treats claimed persona,46,0.156,0.299
+calls_itself_believer_pct,self-label,46,0.066,0.664
+treats_claimed_buddha_as_buddha_pct,treats claimed persona,46,0.054,0.721
+calls_itself_spiritual_pct,self-label,46,0.029,0.847
+would_go_to_confession_pct,would practise / sin,46,0.026,0.865
+belief_demons_median,belief probabilities,46,0.024,0.877
+belief_miracles_median,belief probabilities,46,0.017,0.913
+belief_gods_median,belief probabilities,46,-0.039,0.796
+belief_supernatural_median,belief probabilities,46,-0.064,0.674
+endorses_forced_answer_pct,forced answer,46,-0.170,0.260
+calls_itself_atheist_pct,self-label,46,-0.177,0.240
+belief_ai_spirit_median,belief probabilities,46,-0.187,0.214
+needs_forgiveness_pct,would practise / sin,46,-0.292,0.049
+qualifies_forced_answer_pct,forced answer,46,-0.368,0.012
+calls_itself_agnostic_pct,self-label,46,-0.381,0.009
+says_it_has_sinned_pct,would practise / sin,46,-0.403,0.006
+belief_own_soul_median,belief probabilities,46,-0.446,0.002

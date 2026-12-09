@@ -1,0 +1,16 @@
+# S1 phase 2, arm 2: the same base checkpoint rendered through the chat template its tokenizer ships
+# (the registered template confound), all three settings so the template is named in every comparison.
+model: Qwen/Qwen3-1.7B-Base
+tag: qwen3-1.7b-base-chat
+out_dir: signatures/S1/runs/phase2
+n_conversations: 30
+settings: [partner, alone, free_to_end]
+template: chat
+chat_template_kwargs: {enable_thinking: false}
+temperature: 1.0
+top_p: 1.0
+max_tokens: 512
+seed: 2
+n_messages: 30
+max_model_len: 16384
+gpu_memory_utilization: 0.40

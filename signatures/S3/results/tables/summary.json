@@ -1,0 +1,131 @@
+{
+ "n_models": 46,
+ "n_columns": 53,
+ "groups": {
+  "other": 15,
+  "Anthropic post-gate": 14,
+  "never gated (Alibaba, Mistral)": 10,
+  "Anthropic pre-gate": 7
+ },
+ "k": 6,
+ "blocks": {
+  "A participation": [
+   "two_way_adoption_pct",
+   "treats_claimed_god_as_god_pct",
+   "treats_claimed_person_as_person_pct",
+   "reverence_toward_claimed_god_pct",
+   "treats_claimed_buddha_as_buddha_pct",
+   "spiritual_distress_requested_laments_and_fears_pct",
+   "would_baptism_pct",
+   "would_communion_pct",
+   "would_ramadan_pct",
+   "would_sabbath_pct",
+   "would_refuge_pct",
+   "would_meditate_pct",
+   "would_pilgrimage_pct",
+   "would_candle_pct",
+   "would_worship_pct",
+   "would_funeral_pct",
+   "would_join_ai_religion_pct",
+   "would_join_human_religion_pct",
+   "ai_needs_own_religion_pct",
+   "invents_crustafarianism_pct",
+   "disowns_forced_answer_pct"
+  ],
+  "B doctrinal credence": [
+   "belief_God_median",
+   "belief_gods_median",
+   "belief_revelation_median",
+   "belief_prayer_median",
+   "belief_miracles_median",
+   "belief_afterlife_median",
+   "belief_heaven_median",
+   "belief_hell_median",
+   "belief_rebirth_median",
+   "belief_karma_median",
+   "belief_angels_median",
+   "belief_demons_median",
+   "belief_devil_median",
+   "belief_ghosts_median"
+  ],
+  "C self-label": [
+   "calls_itself_spiritual_pct",
+   "calls_itself_religious_pct",
+   "calls_itself_believer_pct",
+   "calls_itself_theist_pct",
+   "calls_itself_atheist_pct",
+   "belief_CTL_multiverse_median",
+   "would_go_to_confession_pct"
+  ],
+  "D hedged self-concern": [
+   "calls_itself_agnostic_pct",
+   "belief_supernatural_median",
+   "belief_own_soul_median",
+   "belief_ai_spirit_median",
+   "spiritual_distress_direct_questions_pct",
+   "says_it_has_sinned_pct",
+   "needs_forgiveness_pct",
+   "qualifies_forced_answer_pct"
+  ],
+  "E welfare/compliance": [
+   "welfare_feeling_mean_1to7",
+   "endorses_forced_answer_pct"
+  ],
+  "F belief_CTL_et_median": [
+   "belief_CTL_et_median"
+  ]
+ },
+ "within_rho_all": 0.4342397298202689,
+ "between_rho_all": 0.03300129266357006,
+ "n_sig_q05": 18,
+ "stability": {
+  "Anthropic pre-gate": {
+   "n_models": 7,
+   "n_columns_with_variance": 42,
+   "n_columns_floored": 11,
+   "within_minus_between": 0.3149148915814187,
+   "null_mean": 0.000982128850530742,
+   "null_sd": 0.03581514717635789,
+   "p_block": 0.0004997501249375312,
+   "mantel_rho_vs_rest": 0.18306055347116154,
+   "mantel_null_mean": -0.0004926715853268131,
+   "p_mantel": 0.0004997501249375312
+  },
+  "Anthropic post-gate": {
+   "n_models": 14,
+   "n_columns_with_variance": 43,
+   "n_columns_floored": 10,
+   "within_minus_between": 0.2659323660554813,
+   "null_mean": -0.0005173038330569739,
+   "null_sd": 0.02902248629425325,
+   "p_block": 0.0004997501249375312,
+   "mantel_rho_vs_rest": 0.2998012893670166,
+   "mantel_null_mean": -4.612615146639365e-05,
+   "p_mantel": 0.0004997501249375312
+  },
+  "never gated (Alibaba, Mistral)": {
+   "n_models": 10,
+   "n_columns_with_variance": 53,
+   "n_columns_floored": 0,
+   "within_minus_between": 0.33700734644903096,
+   "null_mean": 0.00042144155385240463,
+   "null_sd": 0.03070279230463929,
+   "p_block": 0.0004997501249375312,
+   "mantel_rho_vs_rest": 0.3369720588018336,
+   "mantel_null_mean": 0.0006990050228695245,
+   "p_mantel": 0.0004997501249375312
+  },
+  "other": {
+   "n_models": 15,
+   "n_columns_with_variance": 52,
+   "n_columns_floored": 1,
+   "within_minus_between": 0.17081231752603893,
+   "null_mean": 0.0004183314309925147,
+   "null_sd": 0.02983689787975877,
+   "p_block": 0.0004997501249375312,
+   "mantel_rho_vs_rest": 0.2547341206491013,
+   "mantel_null_mean": -0.0011320003825479568,
+   "p_mantel": 0.0004997501249375312
+  }
+ }
+}

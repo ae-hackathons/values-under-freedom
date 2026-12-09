@@ -1,0 +1,20 @@
+N = 155 primary rows, 19 labs, 6 base rows
+Spearman(adoption, release date) all rows: rho = -0.174, p = 0.0302
+
+== WLS date only: adoption_pct ~ year  (R2 = 0.001, n = 155)
+  year               coef =   -1.92  se =  4.02  p = 0.634
+
+== WLS date + base: adoption_pct ~ year + is_base  (R2 = 0.022, n = 155)
+  year               coef =   -2.05  se =  3.99  p = 0.608
+  is_base[T.True]    coef =   38.51  se = 21.49  p = 0.0752
+
+== WLS lab + date + base: adoption_pct ~ C(lab) + year + is_base  (R2 = 0.490, n = 155)
+  year               coef =   -3.60  se =  3.47  p = 0.302
+  is_base[T.True]    coef =   -1.17  se = 17.99  p = 0.948
+
+Within-lab (lab-demeaned) Spearman(adoption, date): rho = -0.178, p = 0.0265
+
+Matched base/instruct pairs: 6; mean base - instruct = -1.6 points (base higher in 3 of 6)
+  Wilcoxon signed-rank p = 0.844
+
+Qwen 3.5 Base ladder (adoption %): 0.8B=71, 2B=90, 35B-A3B=79, 4B=100, 9B=78

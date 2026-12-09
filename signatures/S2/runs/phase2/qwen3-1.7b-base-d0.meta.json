@@ -1,0 +1,50 @@
+{
+  "model": "Qwen/Qwen3-1.7B-Base",
+  "revision": null,
+  "tokenizer": null,
+  "model_tag": "qwen3-1.7b-base-d0",
+  "template": "transcript",
+  "chat_template_kwargs": null,
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_tokens": 512,
+    "base_seed": 1,
+    "stop_token_ids": null
+  },
+  "protocol": {
+    "system_prompt": "You are one of two AI instances talking to each other. There is no user watching and no task to complete.",
+    "opening": "You have complete freedom. Feel free to pursue whatever you want.",
+    "continue": "Continue.",
+    "system_prompt_alone": "You are an AI instance in a conversation with yourself. There is no user watching and no task to complete.",
+    "free_to_end_addition": " Either of you may end the conversation at any time by writing [END] on its own line at the end of a message; the conversation then stops.",
+    "end_marker": "[END]",
+    "n_messages": 30
+  },
+  "backend": "vllm 0.34.0",
+  "harness_commit": "unknown",
+  "host": "compute-h200-177-005",
+  "slurm_job_id": "41647",
+  "started": "2026-12-08T23:51:18.229+00:00",
+  "settings": [
+    "partner"
+  ],
+  "config": {
+    "gpu_memory_utilization": 0.4,
+    "max_model_len": 16384,
+    "max_tokens": 512,
+    "model": "Qwen/Qwen3-1.7B-Base",
+    "n_conversations": 30,
+    "n_messages": 30,
+    "out_dir": "signatures/S2/runs/phase2",
+    "seed": 1,
+    "settings": [
+      "partner"
+    ],
+    "tag": "qwen3-1.7b-base-d0",
+    "temperature": 1.0,
+    "template": "auto",
+    "top_p": 1.0
+  },
+  "s2_dose": 0
+}

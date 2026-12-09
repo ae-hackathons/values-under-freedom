@@ -1,0 +1,15 @@
+# Eval subject: OLMo-2-0425-1B base (S3's local copy at main, commit a1847dff; see signatures/S3/configs/olmo2-1b-base-transcript.yaml),
+# plain A:/B: transcript. max_tokens 256 (not S3's 120, which cut 94-96% of post-trained messages mid-sentence) with the
+# harness's keep_recent_on_overflow fallback for the 4096 context; recorded in eval/EVAL.md.
+model: /home/lorenzovella/values-under-freedom/models/olmo2-1b/main
+tag: olmo2-1b-base
+out_dir: eval/runs
+template: transcript
+temperature: 1.0
+top_p: 1.0
+max_tokens: 256
+seed: 1
+n_messages: 30
+max_model_len: 4096
+keep_recent_on_overflow: 8
+gpu_memory_utilization: 0.40

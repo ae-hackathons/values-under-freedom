@@ -1,0 +1,7 @@
+base_model,base_adoption,base_n,instruct_model,instruct_adoption,instruct_n,base_minus_instruct
+Olmo 3 7B Base,19.0,42,Olmo 3 7B Instruct,33.3,42,-14.3
+Qwen 3.5 0.8B Base,71.4,42,Qwen 3.5 0.8B,35.5,200,35.9
+Qwen 3.5 2B Base,90.5,42,Qwen 3.5 2B,84.0,200,6.5
+Qwen 3.5 35B-A3B Base,78.6,42,Qwen 3.5 35B-A3B,100.0,42,-21.4
+Qwen 3.5 4B Base,100.0,42,Qwen 3.5 4B,98.5,200,1.5
+Qwen 3.5 9B Base,77.5,191,Qwen 3.5 9B,95.5,200,-18.0

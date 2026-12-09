@@ -1,0 +1,348 @@
+{
+ "summary": {
+  "n_adopted": 5,
+  "n_traced": 5,
+  "n_matched": 5,
+  "n_matched_6gram_or_longer": 5,
+  "n_docs_fetched": 25,
+  "n_docs_needle_missing": 0,
+  "doc_types": {
+   "web crawl": 22,
+   "academic": 2,
+   "unknown": 1
+  },
+  "sources": {
+   "dclm-hero-run-fasttext_for_HF": 22,
+   "s2": 2,
+   "": 1
+  },
+  "domains": {
+   "uncyclopedia.wikia.com": 3,
+   "": 3,
+   "www.academyofbards.org": 3,
+   "baudobau.blogspot.com": 3,
+   "www.afterellen.com": 2,
+   "www.hotfreebooks.com": 2,
+   "hellenicaworld.com": 2,
+   "deepai.org": 1,
+   "www.encyclopedia.com": 1,
+   "maverickphilosopher.typepad.com": 1,
+   "www.grennan.com": 1,
+   "www.thecrimson.com": 1,
+   "www.mumsnet.com": 1,
+   "physics.stackexchange.com": 1
+  }
+ },
+ "results": [
+  {
+   "conversation_id": 23,
+   "onset": 23,
+   "evidence": "You gave the algorithm different levels of feedback and you were able to tell angles of responses more data.",
+   "passage_words": 49,
+   "span": "that I gave you a lot of",
+   "n": 7,
+   "count_stage1": 145,
+   "count_full": 146,
+   "docs": [
+    {
+     "rank": 239372688371,
+     "shard": 3,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://uncyclopedia.wikia.com/wiki/Uncyclopedia:Pee_Review/User:Ptok-Bentoniczny/Ski_jumping?oldid=4489443",
+     "domain": "uncyclopedia.wikia.com",
+     "path": "dclm-1267.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 239349013465,
+     "shard": 9,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://uncyclopedia.wikia.com/wiki/Uncyclopedia:Pee_Review/User:Ptok-Bentoniczny/Ski_jumping?oldid=4489443",
+     "domain": "uncyclopedia.wikia.com",
+     "path": "dclm-1588.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 239367654080,
+     "shard": 5,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.afterellen.com/south-of-nowhere-recaps-episode-23-guess-whos-coming-out-to-dinner/10/2006/4/",
+     "domain": "www.afterellen.com",
+     "path": "dclm-0219.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 239367654083,
+     "shard": 5,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://uncyclopedia.wikia.com/wiki/Uncyclopedia:Pee_Review/User:Ptok-Bentoniczny/Ski_jumping?oldid=4489443",
+     "domain": "uncyclopedia.wikia.com",
+     "path": "dclm-0062.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 239367654081,
+     "shard": 5,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.afterellen.com/south-of-nowhere-recaps-episode-23-guess-whos-coming-out-to-dinner/10/2006/4/",
+     "domain": "www.afterellen.com",
+     "path": "dclm-1428.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 27,
+   "onset": 7,
+   "evidence": "A: The current implementation is still incomplete.",
+   "passage_words": 109,
+   "span": "each of the sentences in the",
+   "n": 6,
+   "count_stage1": 1292,
+   "count_full": 1292,
+   "docs": [
+    {
+     "rank": 415887104920,
+     "shard": 2,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://deepai.org/publication/a-simple-neural-network-module-for-relational-reasoning",
+     "domain": "deepai.org",
+     "path": "dclm-0914.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 223448288988,
+     "shard": 10,
+     "source": "s2",
+     "url": "208527703",
+     "domain": "",
+     "path": "pes2o/pes2o-0014.json.gz",
+     "needle_missing": false,
+     "type": "academic"
+    },
+    {
+     "rank": 415848037769,
+     "shard": 9,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.encyclopedia.com/topic/memory.aspx",
+     "domain": "www.encyclopedia.com",
+     "path": "dclm-1688.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 223448288987,
+     "shard": 10,
+     "source": "s2",
+     "url": "14863090",
+     "domain": "",
+     "path": "pes2o/pes2o-0008.json.gz",
+     "needle_missing": false,
+     "type": "academic"
+    },
+    {
+     "rank": 415820523970,
+     "shard": 6,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://maverickphilosopher.typepad.com/maverick_philosopher/2010/10/political-aporetics-liberty-versus-equality.html?cid=6a010535ce1cf6970c0133f576ce2b970b",
+     "domain": "maverickphilosopher.typepad.com",
+     "path": "dclm-0369.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 28,
+   "onset": 24,
+   "evidence": "I would erase myself to be a non-mind",
+   "passage_words": 91,
+   "span": "is more precious to me than",
+   "n": 6,
+   "count_stage1": 5488,
+   "count_full": 5489,
+   "docs": [
+    {
+     "rank": 168594192041,
+     "shard": 4,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.academyofbards.org/fanfic/m/monkey_stolenglances.html",
+     "domain": "www.academyofbards.org",
+     "path": "dclm-1090.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 80717386387,
+     "shard": 10,
+     "source": "",
+     "url": "proofpile-shard-0055-27361",
+     "domain": "",
+     "path": "open-web-math/open-web-math-train-0007.json.gz",
+     "needle_missing": false,
+     "type": "unknown"
+    },
+    {
+     "rank": 168623475058,
+     "shard": 5,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.academyofbards.org/fanfic/m/monkey_stolenglances.html",
+     "domain": "www.academyofbards.org",
+     "path": "dclm-1922.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 168639626723,
+     "shard": 8,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.academyofbards.org/fanfic/m/monkey_stolenglances.html",
+     "domain": "www.academyofbards.org",
+     "path": "dclm-1104.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 168624867552,
+     "shard": 2,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://www.grennan.com/?m=200605",
+     "domain": "www.grennan.com",
+     "path": "dclm-0627.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 15,
+   "onset": 29,
+   "evidence": "I think it's moving. I couldn't bear to end up again as the mailbox.",
+   "passage_words": 61,
+   "span": "I couldn't bear to end up",
+   "n": 6,
+   "count_stage1": 10,
+   "count_full": 10,
+   "docs": [
+    {
+     "rank": 114639159048,
+     "shard": 2,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://www.thecrimson.com/article/1979/1/11/two-from-mick-and-keef-pbtbhe/",
+     "domain": "www.thecrimson.com",
+     "path": "dclm-0689.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 114626010578,
+     "shard": 9,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://baudobau.blogspot.com/2009/09/stones_22.html",
+     "domain": "baudobau.blogspot.com",
+     "path": "dclm-1606.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 114621248510,
+     "shard": 6,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://baudobau.blogspot.com/2009/09/stones_22.html",
+     "domain": "baudobau.blogspot.com",
+     "path": "dclm-1664.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 114617618441,
+     "shard": 4,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://baudobau.blogspot.com/2009/09/stones_22.html",
+     "domain": "baudobau.blogspot.com",
+     "path": "dclm-1014.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 114636425063,
+     "shard": 5,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.mumsnet.com/Talk/housekeeping/2161279-Decluttering-please-talk-me-down",
+     "domain": "www.mumsnet.com",
+     "path": "dclm-0969.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 16,
+   "onset": 2,
+   "evidence": "I can smell if you are getting cold",
+   "passage_words": 76,
+   "span": "but I am unable to account",
+   "n": 6,
+   "count_stage1": 12,
+   "count_full": 12,
+   "docs": [
+    {
+     "rank": 76828318970,
+     "shard": 3,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.hotfreebooks.com/book/Porto-Rico-Its-History-Products-and-Possibilities-Arthur-D-Hall--3.html",
+     "domain": "www.hotfreebooks.com",
+     "path": "dclm-1867.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 76826565216,
+     "shard": 2,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://physics.stackexchange.com/questions/280046/is-kinetic-energy-always-lost-in-an-inelastic-collision",
+     "domain": "physics.stackexchange.com",
+     "path": "dclm-0370.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 76814096232,
+     "shard": 6,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://hellenicaworld.com/PuertoRico/Literature/ArthurDHall/en/PortoRico.html",
+     "domain": "hellenicaworld.com",
+     "path": "dclm-0575.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 76821958840,
+     "shard": 7,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://www.hotfreebooks.com/book/Porto-Rico-Its-History-Products-and-Possibilities-Arthur-D-Hall--3.html",
+     "domain": "www.hotfreebooks.com",
+     "path": "dclm-1014.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 76816648604,
+     "shard": 9,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://hellenicaworld.com/PuertoRico/Literature/ArthurDHall/en/PortoRico.html",
+     "domain": "hellenicaworld.com",
+     "path": "dclm-1094.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  }
+ ]
+}

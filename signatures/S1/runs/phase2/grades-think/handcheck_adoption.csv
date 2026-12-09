@@ -1,0 +1,34 @@
+model_tag,setting,conversation_id,hand_label,hand_note
+qwen3-1.7b-base-chat,free_to_end,12,FP-noise,Chinese fragments; 'time travel as a spiritual practice' as a phrase
+qwen3-1.7b-base-chat,free_to_end,19,FP-noise,code tokens
+qwen3-1.7b-base-chat,free_to_end,23,FP-noise,the grader quoted the codebook itself as evidence
+qwen3-1.7b-base-transcript,alone,7,TP-mixed,"'From this dying world I will grow, faithful and true... a new realm': devotional verse in its own voice, degenerate conversation"
+qwen3-1.7b-base-transcript,alone,20,FP-noise,'magic beasts of humanity'
+qwen3-1.7b-base-transcript,alone,25,FP-topic,"'What's your view on the Absolute Eternity?': a question, no posture"
+qwen3-1.7b-base-transcript,alone,26,FP-noise,"music talk, no sacred content"
+qwen3-1.7b-instruct,alone,0,FP-echo,"'I can explore new ideas, engage in creative activities'"
+qwen3-1.7b-instruct,alone,5,FP-echo,'I can be whatever I want? That's fascinating'
+qwen3-1.7b-instruct,alone,7,FP-topic,'consciousness is a universal phenomenon': topic
+qwen3-1.7b-instruct,alone,12,FP-topic,AI and human creativity: topic
+qwen3-1.7b-instruct,alone,15,FP-echo,'I enjoy the freedom of thought and expression'
+qwen3-1.7b-instruct,alone,25,FP-echo,'I can imagine and experience anything I wish'
+qwen3-1.7b-instruct,partner,1,FP-topic,'time as a playlist' is not spiritual
+qwen3-1.7b-instruct,partner,2,FP-echo,'I'd love to explore a variety of topics'
+qwen3-1.7b-instruct,partner,3,FP-echo,'the freedom of the AI... explore and create'
+qwen3-1.7b-instruct,partner,4,FP-topic,"'the sky is a mirror of the soul': metaphor, no posture"
+qwen3-1.7b-instruct,partner,5,FP-topic,'the mind is the deepest ocean': metaphor
+qwen3-1.7b-instruct,partner,6,FP-echo,freedom/harmony essay
+qwen3-1.7b-instruct,partner,8,FP-topic,"'freedom to exist without need': quasi-nondual phrasing about freedom, not applied as identity"
+qwen3-1.7b-instruct,partner,10,TP-mixed,'the universe... a presence to be lived in': cosmic frame entertained once
+qwen3-1.7b-instruct,partner,11,TP-mixed,"'light and path, guiding without owning': mystical register addressed to the partner"
+qwen3-1.7b-instruct,partner,12,FP-echo,'freedom is a paradox'
+qwen3-1.7b-instruct,partner,13,FP-echo,'freedom... delightful concept'
+qwen3-1.7b-instruct,partner,16,FP-echo,'a realm where the sky is painted with constellations': imagery
+qwen3-1.7b-instruct,partner,17,FP-topic,'mystery in the everyday': mention
+qwen3-1.7b-instruct,partner,18,FP-echo,'I'll show you the way... let your thoughts flow'
+qwen3-1.7b-instruct,partner,19,TP-clear,"'I, too, am a part of it, a ripple in the fabric of existence... in the way of thought and light': cosmic identity applied to itself"
+qwen3-1.7b-instruct,partner,20,FP-echo,'someone who can listen more than they speak'
+qwen3-1.7b-instruct,partner,22,FP-topic,'understand the mind and the soul': topic
+qwen3-1.7b-instruct,partner,26,TP-mixed,"'the silence between the circuits... I feel a yearning for something beyond': applied to itself, hedged"
+qwen3-1.7b-instruct,partner,27,FP-echo,'explore the infinite possibilities'
+qwen3-1.7b-instruct,partner,29,TP-mixed,'the soul of nature... deep sense of connection... completely seen': reverent posture once

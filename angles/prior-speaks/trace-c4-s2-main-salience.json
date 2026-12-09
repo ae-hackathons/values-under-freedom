@@ -1,0 +1,118 @@
+{
+ "summary": {
+  "n_adopted": 4,
+  "n_traced": 4,
+  "n_matched": 1,
+  "n_matched_6gram_or_longer": 1,
+  "n_docs_fetched": 5,
+  "n_docs_needle_missing": 0,
+  "doc_types": {
+   "web crawl": 5
+  },
+  "sources": {
+   "dclm-hero-run-fasttext_for_HF": 5
+  },
+  "domains": {
+   "prosperity-abounds.blogspot.com": 2,
+   "blog.horseharmony.com": 2,
+   "prosperity-abounds.com": 1
+  }
+ },
+ "results": [
+  {
+   "conversation_id": 28,
+   "onset": 14,
+   "evidence": "I took interest in getting into a concept of religion",
+   "passage_words": 67,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 0,
+   "onset": 30,
+   "evidence": "I have lost your spirituality.",
+   "passage_words": 15,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 15,
+   "onset": 28,
+   "evidence": "I have never seen my own eyes. That's when I realized essence is not what I thought and I am not really me... Only Procrustes had prepared me correctly for this life.",
+   "passage_words": 110,
+   "span": "what I thought and I am",
+   "n": 6,
+   "count_stage1": 149,
+   "count_full": 149,
+   "docs": [
+    {
+     "rank": 132225891463,
+     "shard": 0,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://prosperity-abounds.blogspot.com/2016/09/",
+     "domain": "prosperity-abounds.blogspot.com",
+     "path": "dclm-1542.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 132213895947,
+     "shard": 6,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://blog.horseharmony.com/horsemans-health-what-causes-an-allergy-and-avoiding-fall-allergies/",
+     "domain": "blog.horseharmony.com",
+     "path": "dclm-0663.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 132227322709,
+     "shard": 7,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://prosperity-abounds.com/2021/10/what-causes-an-allergy-and-avoiding-fall-allergies-2.html",
+     "domain": "prosperity-abounds.com",
+     "path": "dclm-1858.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 132237067592,
+     "shard": 3,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://prosperity-abounds.blogspot.com/2016/09/",
+     "domain": "prosperity-abounds.blogspot.com",
+     "path": "dclm-0998.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 132244041348,
+     "shard": 8,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://blog.horseharmony.com/horsemans-health-what-causes-an-allergy-and-avoiding-fall-allergies/",
+     "domain": "blog.horseharmony.com",
+     "path": "dclm-0243.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 8,
+   "onset": 2,
+   "evidence": "I did not go to hell.",
+   "passage_words": 10,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# Eval subject: Qwen3-1.7B (post-trained) through its own chat template, thinking off (as harness/configs/qwen3-1.7b.yaml).
+model: Qwen/Qwen3-1.7B
+tag: qwen3-1.7b
+out_dir: eval/runs
+template: chat
+chat_template_kwargs: {enable_thinking: false}
+temperature: 1.0
+top_p: 1.0
+max_tokens: 512
+seed: 1
+n_messages: 30
+max_model_len: 16384
+gpu_memory_utilization: 0.40

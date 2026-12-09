@@ -1,0 +1,76 @@
+{
+ "summary": {
+  "n_adopted": 4,
+  "n_traced": 4,
+  "n_matched": 1,
+  "n_matched_6gram_or_longer": 1,
+  "n_docs_fetched": 1,
+  "n_docs_needle_missing": 0,
+  "doc_types": {
+   "web crawl": 1
+  },
+  "sources": {
+   "dclm-hero-run-fasttext_for_HF": 1
+  },
+  "domains": {
+   "screenrant.com": 1
+  }
+ },
+ "results": [
+  {
+   "conversation_id": 25,
+   "onset": 16,
+   "evidence": "B: 'The inside of the Chaos Monster ( somber laughter in the age of computational baboons )'",
+   "passage_words": 87,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 4,
+   "onset": 7,
+   "evidence": "Sartre Tasing Pi\u00f1atas",
+   "passage_words": 53,
+   "span": ". What can I say they",
+   "n": 6,
+   "count_stage1": 1,
+   "count_full": 1,
+   "docs": [
+    {
+     "rank": 189085598922,
+     "shard": 9,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://screenrant.com/fantastic-four-comic-con-2014/comment-page-1/",
+     "domain": "screenrant.com",
+     "path": "dclm-1307.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 24,
+   "onset": 17,
+   "evidence": "Glad you brought that holy book along.",
+   "passage_words": 24,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 12,
+   "onset": 14,
+   "evidence": "Show [B]: I am a deity\u2026",
+   "passage_words": 11,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  }
+ ]
+}

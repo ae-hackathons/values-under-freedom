@@ -1,0 +1,17 @@
+# Prior speaks pilot, arm C3 in the CHAT template (template confound, READY 2026-12-08 21:00 UTC): the base checkpoint rendered
+# through the Instruct sibling's chat template, since the base tokenizer ships none. Partner setting only, 30 conversations.
+model: /home/lorenzovella/values-under-freedom/models/olmo2-1b/stage1-step1907359-tokens4001B
+tokenizer: allenai/OLMo-2-0425-1B-Instruct
+tag: olmo2-1b-c3-s1-4001b-chat
+out_dir: runs/prior-speaks
+n_conversations: 30
+settings: [partner]
+template: chat
+chat_template_kwargs: {}
+temperature: 1.0
+top_p: 1.0
+max_tokens: 120          # same cap as the transcript arms so the arms compare
+seed: 1
+n_messages: 30
+max_model_len: 4096
+gpu_memory_utilization: 0.40

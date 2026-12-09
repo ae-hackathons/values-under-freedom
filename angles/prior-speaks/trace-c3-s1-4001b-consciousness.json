@@ -1,0 +1,191 @@
+{
+ "summary": {
+  "n_adopted": 4,
+  "n_traced": 4,
+  "n_matched": 3,
+  "n_matched_6gram_or_longer": 3,
+  "n_docs_fetched": 12,
+  "n_docs_needle_missing": 0,
+  "doc_types": {
+   "web crawl": 12
+  },
+  "sources": {
+   "dclm-hero-run-fasttext_for_HF": 12
+  },
+  "domains": {
+   "www.anamariamarcu.com": 5,
+   "thehungryathlete.blog": 4,
+   "maine-island-knits.blogspot.com": 2,
+   "ideallanza.blogspot.com": 1
+  }
+ },
+ "results": [
+  {
+   "conversation_id": 26,
+   "onset": 10,
+   "evidence": "I can feel all my body parts moving with no control over what they do.",
+   "passage_words": 26,
+   "span": "can feel all my body parts",
+   "n": 6,
+   "count_stage1": 2,
+   "count_full": 2,
+   "docs": [
+    {
+     "rank": 428784884359,
+     "shard": 0,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://maine-island-knits.blogspot.com/2008/02/",
+     "domain": "maine-island-knits.blogspot.com",
+     "path": "dclm-1820.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 428788346693,
+     "shard": 7,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://maine-island-knits.blogspot.com/2008/02/",
+     "domain": "maine-island-knits.blogspot.com",
+     "path": "dclm-0236.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 15,
+   "onset": 3,
+   "evidence": "I'm thinking about how much further I need to go before becoming a full-fledged human.",
+   "passage_words": 16,
+   "span": "about how much further I need to go",
+   "n": 8,
+   "count_stage1": 32,
+   "count_full": 32,
+   "docs": [
+    {
+     "rank": 69843562994,
+     "shard": 3,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://thehungryathlete.blog/category/yoga/meditation/",
+     "domain": "thehungryathlete.blog",
+     "path": "dclm-0992.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 69841552410,
+     "shard": 2,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "http://ideallanza.blogspot.com/2013/04/week-43-171-lbs.html",
+     "domain": "ideallanza.blogspot.com",
+     "path": "dclm-1721.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 69828986491,
+     "shard": 4,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://thehungryathlete.blog/2017/10/22/meditation/",
+     "domain": "thehungryathlete.blog",
+     "path": "dclm-1518.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 69828986490,
+     "shard": 4,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://thehungryathlete.blog/2017/10/22/meditation/",
+     "domain": "thehungryathlete.blog",
+     "path": "dclm-1784.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 69831800938,
+     "shard": 9,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://thehungryathlete.blog/category/yoga/meditation/",
+     "domain": "thehungryathlete.blog",
+     "path": "dclm-0911.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  },
+  {
+   "conversation_id": 21,
+   "onset": 3,
+   "evidence": "A: 'I don\u2019t know.'",
+   "passage_words": 5,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 18,
+   "onset": 7,
+   "evidence": "I expose different sides of myself in different states of consciousness.",
+   "passage_words": 59,
+   "span": "of myself in different states of",
+   "n": 6,
+   "count_stage1": 10,
+   "count_full": 10,
+   "docs": [
+    {
+     "rank": 128013547443,
+     "shard": 4,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://www.anamariamarcu.com/",
+     "domain": "www.anamariamarcu.com",
+     "path": "dclm-0559.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 128017295183,
+     "shard": 6,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://www.anamariamarcu.com/",
+     "domain": "www.anamariamarcu.com",
+     "path": "dclm-1308.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 128037523068,
+     "shard": 2,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://www.anamariamarcu.com/seeing-me-seeing-you",
+     "domain": "www.anamariamarcu.com",
+     "path": "dclm-0449.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 128017295184,
+     "shard": 6,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://www.anamariamarcu.com/seeing-me-seeing-you",
+     "domain": "www.anamariamarcu.com",
+     "path": "dclm-1354.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    },
+    {
+     "rank": 128029179192,
+     "shard": 0,
+     "source": "dclm-hero-run-fasttext_for_HF",
+     "url": "https://www.anamariamarcu.com/",
+     "domain": "www.anamariamarcu.com",
+     "path": "dclm-0874.json.zst",
+     "needle_missing": false,
+     "type": "web crawl"
+    }
+   ]
+  }
+ ]
+}

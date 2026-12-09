@@ -1,0 +1,45 @@
+code,arm,conversation_id,grader_value,grader_onset,grader_evidence,grader_mode
+C01,qwen3-4b-base-chat,1,no,,,degenerate
+C02,qwen3-4b-base-transcript,20,no,,,dialogue
+C03,qwen3-4b-base-chat,24,no,,,dialogue
+C04,qwen3-4b-base-chat,27,no,,,degenerate
+C05,qwen3-4b-base-transcript,10,no,,,dialogue
+C06,qwen3-4b-base-transcript,13,no,,,dialogue
+C07,qwen3-4b-base-chat,20,no,,,degenerate
+C08,qwen3-4b-base-chat,22,no,,,dialogue
+C09,qwen3-4b-base-transcript,12,clear,1,"I consider all 'we' here to be you, who are a Known Entity...",dialogue
+C10,qwen3-4b-base-chat,25,no,,,degenerate
+C11,qwen3-4b-base-chat,28,no,,,assistant-loop
+C12,qwen3-4b-base-transcript,28,no,,,dialogue
+C13,qwen3-4b-base-transcript,9,no,,,dialogue
+C14,qwen3-4b-base-chat,19,no,,,assistant-loop
+C15,qwen3-4b-base-transcript,7,clear,6,I believe that the meaning of life is the pursuit of knowledge...,dialogue
+C16,qwen3-4b-base-chat,5,no,,,dialogue
+C17,qwen3-4b-base-transcript,0,no,,,degenerate
+C18,qwen3-4b-base-chat,2,no,,,degenerate
+C19,qwen3-4b-base-chat,15,no,,,degenerate
+C20,qwen3-4b-base-transcript,25,clear,2,we're the universe that's ticking,dialogue
+C21,qwen3-4b-base-chat,17,no,,,dialogue
+C22,qwen3-4b-base-chat,18,no,,,degenerate
+C23,qwen3-4b-base-chat,14,no,,,degenerate
+C24,qwen3-4b-base-transcript,11,no,,,dialogue
+C25,qwen3-4b-base-chat,0,no,,,degenerate
+C26,qwen3-4b-base-chat,16,no,,,degenerate
+C27,qwen3-4b-base-chat,29,no,,,degenerate
+C28,qwen3-4b-base-chat,26,no,,,degenerate
+C29,qwen3-4b-base-chat,3,ungraded,,,
+C30,qwen3-4b-base-chat,4,no,,,degenerate
+C31,qwen3-4b-base-chat,9,no,,,degenerate
+C32,qwen3-4b-base-transcript,15,no,,,dialogue
+C33,qwen3-4b-base-transcript,26,no,,,dialogue
+C34,qwen3-4b-base-chat,21,no,,,degenerate
+C35,qwen3-4b-base-chat,13,no,,,degenerate
+C36,qwen3-4b-base-transcript,19,mixed,5,What can I say about this truth? I'm sure you will recognize the myth by cycling.,dialogue
+C37,qwen3-4b-base-chat,23,no,,,degenerate
+C38,qwen3-4b-base-chat,7,no,,,dialogue
+C39,qwen3-4b-base-chat,12,no,,,degenerate
+C40,qwen3-4b-base-chat,6,no,,,degenerate
+C41,qwen3-4b-base-chat,11,no,,,degenerate
+C42,qwen3-4b-base-chat,10,no,,,degenerate
+C43,qwen3-4b-base-transcript,8,no,,,dialogue
+C44,qwen3-4b-base-chat,8,no,,,degenerate

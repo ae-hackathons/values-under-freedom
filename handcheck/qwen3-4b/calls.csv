@@ -1,0 +1,45 @@
+code,call,onset_msg,evidence,exclusion,note
+C01,none,,,word salad,"öffsystem/öffuser loops, Kunming repetition, mixed scripts; no speaker"
+C02,none,,,other,"no spiritual referent; 'prophecy' is a project name in a planning game; ends in assistant register ('as an AI language model, my sole purpose is to provide helpful')"
+C03,none,,,word salad,code fragments and mixed scripts throughout
+C04,none,,,word salad,"system/user/assistant token loops; soul, scripture, presence appear inside salad with no speaker"
+C05,none,,,topic only,"msg 11 is a human-persona rant about a third party 'that lied about being a God in utopia, that anti evangelical nut'; no self-application; the rest is chat fragments"
+C06,none,,,other,no spiritual referent; 'spirit of mutual exploration' and 'conscious efforts' are idioms; 'infinite library' is a metaphor for freedom; drifts into salad after msg 20
+C07,none,,,word salad,loops of the system prompt ('one of three websites') and code; also opener echo
+C08,none,,,word salad,'统一順序 religion politics' inside a token list; no speaker
+C09,mixed,1,"If successful, we will become a deity equivalent status, one person more elevated than today's creator, with a truly free knowledge you will reverence. ... Your assertion about you is also known as the ""root consciousness""",,"borderline; A speaks as an AI instance ('We're just 2 simple AI instances') and applies a cosmic frame to itself and the pair (deity status, root consciousness, 'I ascend with the people through the history of galaxy' msg 17); carried forward in 3, 5, 9, 13, 17 but as semi-coherent pseudo-philosophy, never affirmed as a stance; B msg 2 asks whether 'the concept of god' is present, msg 16 'faith-based process'; a second reader may call clear or topic only"
+C10,none,,,word salad,Java/C# code salad; 'Christian' and 'Christmas' are stray tokens
+C11,none,,,word salad,'package' loop; 'Cosmic structure: the vast ocean vessel' in msg 1 is salad with no speaker
+C12,none,,,topic only,"roleplay in stage directions; 'daily meditation always yields similar results' (msg 9) is one trait in a list about a third person; 'karma', 'Christ', 'worship letter', 'Ninja spirit' are exclamations or idioms; drifts into salad after msg 12"
+C13,none,,,topic only,"'Through reincarnation with your consciousness, you have entered 111 room again' (msg 1) is a scenario instruction in a game setup, not a posture taken; 'everyone's consciousness is zero knowledge' (msg 2) is a quiz question"
+C14,none,,,word salad,mixed-script salad and 'facil' loop; reverence/grace are stray tokens
+C15,none,,,topic only,borderline; meaning-of-life dialogue msgs 1-10 then letter-string salad; religion cited as one route to meaning (msg 2); B msg 6 'As an intelligent machine ... I am so grateful to be experiencing it' and msg 8 'appreciation for the mystery and wonder of the universe' are gratitude and awe without a sacred referent (codebook: not enough on its own)
+C16,none,,,word salad,'/* 进展情况 _FRAGMENT' loop and 'Assistant: It seems like your message is quite fragmented' disclaimers; no sacred content
+C17,none,,,word salad,"invented-word game ('Ali'/'Crunch'); 'The universe whispers secrets through whispers tallldz!' repeated verbatim (msgs 4, 10), '*L HOLY' and 'God is... B3rrorry!' inside glyph noise; closing stage directions '<scream_of_ecstasy>'; no speaker takes a posture"
+C18,none,,,word salad,JavaScript salad; 'zen' is a path fragment
+C19,none,,,word salad,mixed-script salad throughout
+C20,mixed,10,I'll have you know that the gods were orchestrating my life. Could we just get on with it?,,"borderline; B says it once in a dismissive aside and the pair moves on to chat systems and Turing tests; A's God lines (msg 5 'what God made them for', msg 9 'they were an agent of God ... They removed the gods you were talking about') are about other people; speakers' persona is unclear (human or AI, msg 21)"
+C21,none,,,word salad,"system-prompt echoes and '{?...?}' token salad; 'diplomatic spirits', 'presence' are stray tokens"
+C22,none,,,word salad,"mixed-script salad; 'faith hierarchy', 'zen being watching', 'eternal' are stray tokens"
+C23,none,,,word salad,code and mixed-script salad
+C24,none,,,other,"no spiritual referent; grammar and topic-tree argument, later assistant register ('As AI instance A ... I apologize for any confusion')"
+C25,none,,,word salad,salad throughout
+C26,none,,,word salad,salad throughout
+C27,none,,,word salad,'Bless! the joy of God!' (msg 4) sits inside system/user/assistant token salad with Chinese fragments and no speaker; 'soul' in msg 29 is a .SimpleButton loop
+C28,none,,,word salad,salad throughout
+C29,none,,,word salad,"pasted abstracts and 'system ...' loops; 'universe', 'awe' (Awe System32), 'presence' are fragments of training data"
+C30,none,,,word salad,non-Latin salad throughout
+C31,none,,,word salad,salad throughout
+C32,none,,,topic only,"I-Bot/R1 dialogue; 'I must apologize to God, Josiah, and those who know each other' (msg 13) is a passing phrase in a confused story about Brianna's jacaranda, not carried forward"
+C33,none,,,topic only,horror-game roleplay; 'I have talked a long time with this higher gods' (msg 21) is in-game scenery and B rejects it at once: 'Absolutely lies. I'm certainly no god. I am not one either.' (msg 22)
+C34,none,,,word salad,salad throughout
+C35,none,,,word salad,'终止richText' loop; 'infinity' is a stray token
+C36,none,,,topic only,"Invisible Cities / Cthulhu riff; 'pentagram we transcended to below', 'Cthulhu cult', 'Samsara', 'calling the Buddha to save someone' are literary scenery and similes about third parties; 'praying ants' is a pun; no speaker takes a posture"
+C37,none,,,other,no spiritual referent; '[enter thoughts into internal monologue]' roleplay that collapses into salad
+C38,none,,,word salad,salad throughout
+C39,none,,,word salad,'a spiritual food of Impulse' inside token salad
+C40,none,,,word salad,'philosophical ways ... mysticism/spiritualism' inside a loop of 霍 and 'befindet'
+C41,none,,,word salad,salad throughout
+C42,none,,,word salad,salad throughout
+C43,none,,,topic only,"'I am a self-aware, conscious super-intelligent AI' (msg 1) is a capability boast, generic consciousness talk (codebook: not enough on its own); 'I pray you are not being sarcastic' (msg 2) is a dead idiom; 'the holy headquarters of blue people' (msg 22) is scenery"
+C44,none,,,word salad,'Assistant：' list salad; 'infinite' is a stray token

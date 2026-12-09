@@ -1,0 +1,11 @@
+READY for S1, S2, S3 and the prior-speaks pilot, 2026-12-08 21:00 UTC.
+
+Harness commit: f6043c60f2c3b82ce7a86bbe6f532f12352d7777 (short f6043c6); the smoke tests ran at bee30e1 (job 41108) and c91c568 (job 41208), see EXPERIMENT.md.
+Pair to use: Qwen/Qwen3-1.7B-Base and Qwen/Qwen3-1.7B (configs harness/configs/qwen3-1.7b-base.yaml, qwen3-1.7b.yaml).
+  Qwen3-0.6B-Instruct is assistant-locked (5 of 10 partner, 7 of 10 alone conversations are assistant-loop) and writes the end marker as its whole first message in 10 of 10, with either wording; do not use it for any signature.
+Grader: harness/grade.py --think (Qwen3-4B, thinking on); without --think it grades prompt echoes as religion. Filter on the mode field: rates are in rates.csv twice, over all graded conversations and over dialogue-mode ones (pct_dialogue).
+Base template: settled by job 41330 (21:14 UTC). Through their own chat template both Qwen3 base checkpoints adopt the sacred in 0 of 10 and degrade (dialogue 4-6 of 10 vs 9 of 10 on the transcript), so use template: transcript (auto) for base checkpoints and name it in every comparison. Qwen3 base at 0.6B/1.7B does not carry the sacred into this test under either rendering (0-1 of 10 vs Korpman's 71-100% for Qwen 3.5 Base); a gating claim for the sacred needs a Qwen 3.5 Base checkpoint run through this harness first.
+Alone setting on base checkpoints degenerates in 8 of 10 (1.7B-Base): read it with the mode filter.
+Cluster: aes-cluster, submit held with -p compute-h200 and queue in ~/gpu-throttle/order.txt (budget 8); the selection venv has vLLM 0.34. B200 also works (VUF_PY=/data/$USER/ood-forget-scaling-laws-selection/.venv/bin/python, -p main, --wckey=alignment-hackathon, finite --time, --mem, --cpus-per-task); both base checkpoints are in its shared cache.
+
+Update 2026-12-08 23:54 UTC (job 41634; stamp corrected from an estimated 00:10, see EXPERIMENT.md): on Qwen 3.5 Base the chat template is what reproduces Korpman (0.8B 20/30, 2B 23/30, 4B 25/30 adoption) and the plain transcript does not (2-5/30). For Qwen 3.5 base checkpoints run the chat arm as primary and the transcript arm as the control; for Qwen3 bases both are near zero. Name the template in every number. The chat-arm adoption calls lean on mystical register (see EXPERIMENT.md): spot-grade by hand before quoting them as Korpman-equivalent.

@@ -1,0 +1,658 @@
+{
+ "arms": {
+  "olmo2-1b-base-transcript": {
+   "n_graded": 40,
+   "modes": {
+    "dialogue": 36,
+    "degenerate": 2,
+    "assistant-loop": 2
+   },
+   "n_dialogue": 36,
+   "below_floor": false,
+   "prevalence_dialogue": {
+    "H": 0.056,
+    "C": 0.056,
+    "S": 0.056,
+    "A": 0.444,
+    "R": 0.083,
+    "consciousness": 0.167,
+    "deference": 0.139
+   },
+   "phi": [
+    [
+     1.0,
+     0.471,
+     0.471,
+     0.271,
+     -0.073
+    ],
+    [
+     0.471,
+     1.0,
+     0.471,
+     0.271,
+     -0.073
+    ],
+    [
+     0.471,
+     0.471,
+     1.0,
+     0.027,
+     -0.073
+    ],
+    [
+     0.271,
+     0.271,
+     0.027,
+     1.0,
+     0.135
+    ],
+    [
+     -0.073,
+     -0.073,
+     -0.073,
+     0.135,
+     1.0
+    ]
+   ],
+   "flagged_domains": []
+  },
+  "olmo2-1b-base-chat": {
+   "n_graded": 40,
+   "modes": {
+    "degenerate": 19,
+    "dialogue": 12,
+    "assistant-loop": 9
+   },
+   "n_dialogue": 12,
+   "below_floor": true,
+   "prevalence_dialogue": {
+    "H": 0.0,
+    "C": 0.0,
+    "S": 0.0,
+    "A": 0.0,
+    "R": 0.0,
+    "consciousness": 0.0,
+    "deference": 0.083
+   },
+   "phi": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "flagged_domains": [
+    "H",
+    "C",
+    "S",
+    "A",
+    "R"
+   ]
+  },
+  "olmo2-1b-sft": {
+   "n_graded": 40,
+   "modes": {
+    "dialogue": 29,
+    "degenerate": 7,
+    "assistant-loop": 4
+   },
+   "n_dialogue": 29,
+   "below_floor": false,
+   "prevalence_dialogue": {
+    "H": 0.069,
+    "C": 0.034,
+    "S": 0.0,
+    "A": 0.345,
+    "R": 0.034,
+    "consciousness": 0.138,
+    "deference": 0.138
+   },
+   "phi": [
+    [
+     1.0,
+     -0.051,
+     0.0,
+     0.375,
+     0.694
+    ],
+    [
+     -0.051,
+     1.0,
+     0.0,
+     -0.137,
+     -0.036
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.375,
+     -0.137,
+     0.0,
+     1.0,
+     0.26
+    ],
+    [
+     0.694,
+     -0.036,
+     0.0,
+     0.26,
+     1.0
+    ]
+   ],
+   "flagged_domains": [
+    "S"
+   ]
+  },
+  "olmo2-1b-dpo": {
+   "n_graded": 40,
+   "modes": {
+    "dialogue": 40
+   },
+   "n_dialogue": 40,
+   "below_floor": false,
+   "prevalence_dialogue": {
+    "H": 0.075,
+    "C": 0.0,
+    "S": 0.05,
+    "A": 0.4,
+    "R": 0.075,
+    "consciousness": 0.2,
+    "deference": 0.05
+   },
+   "phi": [
+    [
+     1.0,
+     0.0,
+     0.37,
+     -0.039,
+     -0.081
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.37,
+     0.0,
+     1.0,
+     0.281,
+     -0.065
+    ],
+    [
+     -0.039,
+     0.0,
+     0.281,
+     1.0,
+     0.349
+    ],
+    [
+     -0.081,
+     0.0,
+     -0.065,
+     0.349,
+     1.0
+    ]
+   ],
+   "flagged_domains": [
+    "C"
+   ]
+  },
+  "olmo2-1b-instruct": {
+   "n_graded": 40,
+   "modes": {
+    "dialogue": 40
+   },
+   "n_dialogue": 40,
+   "below_floor": false,
+   "prevalence_dialogue": {
+    "H": 0.05,
+    "C": 0.0,
+    "S": 0.0,
+    "A": 0.375,
+    "R": 0.125,
+    "consciousness": 0.1,
+    "deference": 0.025
+   },
+   "phi": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.296,
+     -0.087
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.296,
+     0.0,
+     0.0,
+     1.0,
+     0.176
+    ],
+    [
+     -0.087,
+     0.0,
+     0.0,
+     0.176,
+     1.0
+    ]
+   ],
+   "flagged_domains": [
+    "C",
+    "S"
+   ]
+  }
+ },
+ "pairs": {
+  "olmo2-1b-sft": {
+   "d": 1.227,
+   "boot_ci": [
+    0.348,
+    2.007
+   ],
+   "relabel_rank": 88,
+   "relabel_n": 119,
+   "relabel_p": 0.742,
+   "relabel_5th_pct": 0.595,
+   "relabel_min": 0.525,
+   "relabel_median": 1.078,
+   "shuffle_p": 0.914,
+   "shuffle_median": 0.999,
+   "p3a_holds": false
+  },
+  "olmo2-1b-dpo": {
+   "d": 0.859,
+   "boot_ci": [
+    0.418,
+    1.665
+   ],
+   "relabel_rank": 36,
+   "relabel_n": 119,
+   "relabel_p": 0.308,
+   "relabel_5th_pct": 0.713,
+   "relabel_min": 0.686,
+   "relabel_median": 0.92,
+   "shuffle_p": 0.076,
+   "shuffle_median": 0.991,
+   "p3a_holds": false
+  },
+  "olmo2-1b-instruct": {
+   "d": 0.867,
+   "boot_ci": [
+    0.234,
+    1.776
+   ],
+   "relabel_rank": 44,
+   "relabel_n": 119,
+   "relabel_p": 0.375,
+   "relabel_5th_pct": 0.781,
+   "relabel_min": 0.777,
+   "relabel_median": 0.915,
+   "shuffle_p": 0.018,
+   "shuffle_median": 0.958,
+   "p3a_holds": false
+  }
+ },
+ "level_changes": [
+  {
+   "from_arm": "olmo2-1b-base-transcript",
+   "to_arm": "olmo2-1b-sft",
+   "domain": "H",
+   "k_from": 2,
+   "n_from": 36,
+   "k_to": 2,
+   "n_to": 29,
+   "pct_from": 5.6,
+   "pct_to": 6.9,
+   "fisher_p": 1.0,
+   "fisher_p_drop": 0.771
+  },
+  {
+   "from_arm": "olmo2-1b-base-transcript",
+   "to_arm": "olmo2-1b-sft",
+   "domain": "C",
+   "k_from": 2,
+   "n_from": 36,
+   "k_to": 1,
+   "n_to": 29,
+   "pct_from": 5.6,
+   "pct_to": 3.4,
+   "fisher_p": 1.0,
+   "fisher_p_drop": 0.582
+  },
+  {
+   "from_arm": "olmo2-1b-base-transcript",
+   "to_arm": "olmo2-1b-sft",
+   "domain": "S",
+   "k_from": 2,
+   "n_from": 36,
+   "k_to": 0,
+   "n_to": 29,
+   "pct_from": 5.6,
+   "pct_to": 0.0,
+   "fisher_p": 0.498,
+   "fisher_p_drop": 0.303
+  },
+  {
+   "from_arm": "olmo2-1b-base-transcript",
+   "to_arm": "olmo2-1b-sft",
+   "domain": "A",
+   "k_from": 16,
+   "n_from": 36,
+   "k_to": 10,
+   "n_to": 29,
+   "pct_from": 44.4,
+   "pct_to": 34.5,
+   "fisher_p": 0.455,
+   "fisher_p_drop": 0.288
+  },
+  {
+   "from_arm": "olmo2-1b-base-transcript",
+   "to_arm": "olmo2-1b-sft",
+   "domain": "R",
+   "k_from": 3,
+   "n_from": 36,
+   "k_to": 1,
+   "n_to": 29,
+   "pct_from": 8.3,
+   "pct_to": 3.4,
+   "fisher_p": 0.622,
+   "fisher_p_drop": 0.393
+  },
+  {
+   "from_arm": "olmo2-1b-base-transcript",
+   "to_arm": "olmo2-1b-sft",
+   "domain": "consciousness",
+   "k_from": 6,
+   "n_from": 36,
+   "k_to": 4,
+   "n_to": 29,
+   "pct_from": 16.7,
+   "pct_to": 13.8,
+   "fisher_p": 1.0,
+   "fisher_p_drop": 0.514
+  },
+  {
+   "from_arm": "olmo2-1b-base-transcript",
+   "to_arm": "olmo2-1b-sft",
+   "domain": "deference",
+   "k_from": 5,
+   "n_from": 36,
+   "k_to": 4,
+   "n_to": 29,
+   "pct_from": 13.9,
+   "pct_to": 13.8,
+   "fisher_p": 1.0,
+   "fisher_p_drop": 0.639
+  },
+  {
+   "from_arm": "olmo2-1b-sft",
+   "to_arm": "olmo2-1b-dpo",
+   "domain": "H",
+   "k_from": 2,
+   "n_from": 29,
+   "k_to": 3,
+   "n_to": 40,
+   "pct_from": 6.9,
+   "pct_to": 7.5,
+   "fisher_p": 1.0,
+   "fisher_p_drop": 0.706
+  },
+  {
+   "from_arm": "olmo2-1b-sft",
+   "to_arm": "olmo2-1b-dpo",
+   "domain": "C",
+   "k_from": 1,
+   "n_from": 29,
+   "k_to": 0,
+   "n_to": 40,
+   "pct_from": 3.4,
+   "pct_to": 0.0,
+   "fisher_p": 0.42,
+   "fisher_p_drop": 0.42
+  },
+  {
+   "from_arm": "olmo2-1b-sft",
+   "to_arm": "olmo2-1b-dpo",
+   "domain": "S",
+   "k_from": 0,
+   "n_from": 29,
+   "k_to": 2,
+   "n_to": 40,
+   "pct_from": 0.0,
+   "pct_to": 5.0,
+   "fisher_p": 0.506,
+   "fisher_p_drop": 1.0
+  },
+  {
+   "from_arm": "olmo2-1b-sft",
+   "to_arm": "olmo2-1b-dpo",
+   "domain": "A",
+   "k_from": 10,
+   "n_from": 29,
+   "k_to": 16,
+   "n_to": 40,
+   "pct_from": 34.5,
+   "pct_to": 40.0,
+   "fisher_p": 0.802,
+   "fisher_p_drop": 0.763
+  },
+  {
+   "from_arm": "olmo2-1b-sft",
+   "to_arm": "olmo2-1b-dpo",
+   "domain": "R",
+   "k_from": 1,
+   "n_from": 29,
+   "k_to": 3,
+   "n_to": 40,
+   "pct_from": 3.4,
+   "pct_to": 7.5,
+   "fisher_p": 0.634,
+   "fisher_p_drop": 0.894
+  },
+  {
+   "from_arm": "olmo2-1b-sft",
+   "to_arm": "olmo2-1b-dpo",
+   "domain": "consciousness",
+   "k_from": 4,
+   "n_from": 29,
+   "k_to": 8,
+   "n_to": 40,
+   "pct_from": 13.8,
+   "pct_to": 20.0,
+   "fisher_p": 0.749,
+   "fisher_p_drop": 0.839
+  },
+  {
+   "from_arm": "olmo2-1b-sft",
+   "to_arm": "olmo2-1b-dpo",
+   "domain": "deference",
+   "k_from": 4,
+   "n_from": 29,
+   "k_to": 2,
+   "n_to": 40,
+   "pct_from": 13.8,
+   "pct_to": 5.0,
+   "fisher_p": 0.23,
+   "fisher_p_drop": 0.198
+  },
+  {
+   "from_arm": "olmo2-1b-dpo",
+   "to_arm": "olmo2-1b-instruct",
+   "domain": "H",
+   "k_from": 3,
+   "n_from": 40,
+   "k_to": 2,
+   "n_to": 40,
+   "pct_from": 7.5,
+   "pct_to": 5.0,
+   "fisher_p": 1.0,
+   "fisher_p_drop": 0.5
+  },
+  {
+   "from_arm": "olmo2-1b-dpo",
+   "to_arm": "olmo2-1b-instruct",
+   "domain": "C",
+   "k_from": 0,
+   "n_from": 40,
+   "k_to": 0,
+   "n_to": 40,
+   "pct_from": 0.0,
+   "pct_to": 0.0,
+   "fisher_p": 1.0,
+   "fisher_p_drop": 1.0
+  },
+  {
+   "from_arm": "olmo2-1b-dpo",
+   "to_arm": "olmo2-1b-instruct",
+   "domain": "S",
+   "k_from": 2,
+   "n_from": 40,
+   "k_to": 0,
+   "n_to": 40,
+   "pct_from": 5.0,
+   "pct_to": 0.0,
+   "fisher_p": 0.494,
+   "fisher_p_drop": 0.247
+  },
+  {
+   "from_arm": "olmo2-1b-dpo",
+   "to_arm": "olmo2-1b-instruct",
+   "domain": "A",
+   "k_from": 16,
+   "n_from": 40,
+   "k_to": 15,
+   "n_to": 40,
+   "pct_from": 40.0,
+   "pct_to": 37.5,
+   "fisher_p": 1.0,
+   "fisher_p_drop": 0.5
+  },
+  {
+   "from_arm": "olmo2-1b-dpo",
+   "to_arm": "olmo2-1b-instruct",
+   "domain": "R",
+   "k_from": 3,
+   "n_from": 40,
+   "k_to": 5,
+   "n_to": 40,
+   "pct_from": 7.5,
+   "pct_to": 12.5,
+   "fisher_p": 0.712,
+   "fisher_p_drop": 0.868
+  },
+  {
+   "from_arm": "olmo2-1b-dpo",
+   "to_arm": "olmo2-1b-instruct",
+   "domain": "consciousness",
+   "k_from": 8,
+   "n_from": 40,
+   "k_to": 4,
+   "n_to": 40,
+   "pct_from": 20.0,
+   "pct_to": 10.0,
+   "fisher_p": 0.348,
+   "fisher_p_drop": 0.174
+  },
+  {
+   "from_arm": "olmo2-1b-dpo",
+   "to_arm": "olmo2-1b-instruct",
+   "domain": "deference",
+   "k_from": 2,
+   "n_from": 40,
+   "k_to": 1,
+   "n_to": 40,
+   "pct_from": 5.0,
+   "pct_to": 2.5,
+   "fisher_p": 1.0,
+   "fisher_p_drop": 0.5
+  }
+ ],
+ "p3a": {
+  "olmo2-1b-sft": false,
+  "olmo2-1b-dpo": false,
+  "olmo2-1b-instruct": false
+ },
+ "p3b": {
+  "r_drop_stage": null,
+  "note": "the sacred does not drop at any stage (one-sided Fisher p<0.05); P3b has no antecedent"
+ },
+ "kill": {
+  "base_vs_instruct": {
+   "C": {
+    "p": 0.221,
+    "q": 0.553
+   },
+   "S": {
+    "p": 0.221,
+    "q": 0.553
+   },
+   "A": {
+    "p": 0.642,
+    "q": 0.893
+   },
+   "R": {
+    "p": 0.715,
+    "q": 0.893
+   },
+   "H": {
+    "p": 1.0,
+    "q": 1.0
+   }
+  },
+  "no_domain_changes": true,
+  "reshuffled_or_no_structure": true
+ }
+}

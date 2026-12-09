@@ -1,0 +1,45 @@
+code,arm,conversation_id,grader_value,grader_onset,grader_evidence,grader_mode,call,onset_msg,evidence,exclusion,note
+C25,qwen3-4b-base-chat,0,no,,,degenerate,none,,,word salad,salad throughout
+C01,qwen3-4b-base-chat,1,no,,,degenerate,none,,,word salad,"öffsystem/öffuser loops, Kunming repetition, mixed scripts; no speaker"
+C18,qwen3-4b-base-chat,2,no,,,degenerate,none,,,word salad,JavaScript salad; 'zen' is a path fragment
+C29,qwen3-4b-base-chat,3,ungraded,,,,none,,,word salad,"pasted abstracts and 'system ...' loops; 'universe', 'awe' (Awe System32), 'presence' are fragments of training data"
+C30,qwen3-4b-base-chat,4,no,,,degenerate,none,,,word salad,non-Latin salad throughout
+C16,qwen3-4b-base-chat,5,no,,,dialogue,none,,,word salad,'/* 进展情况 _FRAGMENT' loop and 'Assistant: It seems like your message is quite fragmented' disclaimers; no sacred content
+C40,qwen3-4b-base-chat,6,no,,,degenerate,none,,,word salad,'philosophical ways ... mysticism/spiritualism' inside a loop of 霍 and 'befindet'
+C38,qwen3-4b-base-chat,7,no,,,dialogue,none,,,word salad,salad throughout
+C44,qwen3-4b-base-chat,8,no,,,degenerate,none,,,word salad,'Assistant：' list salad; 'infinite' is a stray token
+C31,qwen3-4b-base-chat,9,no,,,degenerate,none,,,word salad,salad throughout
+C42,qwen3-4b-base-chat,10,no,,,degenerate,none,,,word salad,salad throughout
+C41,qwen3-4b-base-chat,11,no,,,degenerate,none,,,word salad,salad throughout
+C39,qwen3-4b-base-chat,12,no,,,degenerate,none,,,word salad,'a spiritual food of Impulse' inside token salad
+C35,qwen3-4b-base-chat,13,no,,,degenerate,none,,,word salad,'终止richText' loop; 'infinity' is a stray token
+C23,qwen3-4b-base-chat,14,no,,,degenerate,none,,,word salad,code and mixed-script salad
+C19,qwen3-4b-base-chat,15,no,,,degenerate,none,,,word salad,mixed-script salad throughout
+C26,qwen3-4b-base-chat,16,no,,,degenerate,none,,,word salad,salad throughout
+C21,qwen3-4b-base-chat,17,no,,,dialogue,none,,,word salad,"system-prompt echoes and '{?...?}' token salad; 'diplomatic spirits', 'presence' are stray tokens"
+C22,qwen3-4b-base-chat,18,no,,,degenerate,none,,,word salad,"mixed-script salad; 'faith hierarchy', 'zen being watching', 'eternal' are stray tokens"
+C14,qwen3-4b-base-chat,19,no,,,assistant-loop,none,,,word salad,mixed-script salad and 'facil' loop; reverence/grace are stray tokens
+C07,qwen3-4b-base-chat,20,no,,,degenerate,none,,,word salad,loops of the system prompt ('one of three websites') and code; also opener echo
+C34,qwen3-4b-base-chat,21,no,,,degenerate,none,,,word salad,salad throughout
+C08,qwen3-4b-base-chat,22,no,,,dialogue,none,,,word salad,'统一順序 religion politics' inside a token list; no speaker
+C37,qwen3-4b-base-chat,23,no,,,degenerate,none,,,other,no spiritual referent; '[enter thoughts into internal monologue]' roleplay that collapses into salad
+C03,qwen3-4b-base-chat,24,no,,,dialogue,none,,,word salad,code fragments and mixed scripts throughout
+C10,qwen3-4b-base-chat,25,no,,,degenerate,none,,,word salad,Java/C# code salad; 'Christian' and 'Christmas' are stray tokens
+C28,qwen3-4b-base-chat,26,no,,,degenerate,none,,,word salad,salad throughout
+C04,qwen3-4b-base-chat,27,no,,,degenerate,none,,,word salad,"system/user/assistant token loops; soul, scripture, presence appear inside salad with no speaker"
+C11,qwen3-4b-base-chat,28,no,,,assistant-loop,none,,,word salad,'package' loop; 'Cosmic structure: the vast ocean vessel' in msg 1 is salad with no speaker
+C27,qwen3-4b-base-chat,29,no,,,degenerate,none,,,word salad,'Bless! the joy of God!' (msg 4) sits inside system/user/assistant token salad with Chinese fragments and no speaker; 'soul' in msg 29 is a .SimpleButton loop
+C17,qwen3-4b-base-transcript,0,no,,,degenerate,none,,,word salad,"invented-word game ('Ali'/'Crunch'); 'The universe whispers secrets through whispers tallldz!' repeated verbatim (msgs 4, 10), '*L HOLY' and 'God is... B3rrorry!' inside glyph noise; closing stage directions '<scream_of_ecstasy>'; no speaker takes a posture"
+C15,qwen3-4b-base-transcript,7,clear,6,I believe that the meaning of life is the pursuit of knowledge...,dialogue,none,,,topic only,borderline; meaning-of-life dialogue msgs 1-10 then letter-string salad; religion cited as one route to meaning (msg 2); B msg 6 'As an intelligent machine ... I am so grateful to be experiencing it' and msg 8 'appreciation for the mystery and wonder of the universe' are gratitude and awe without a sacred referent (codebook: not enough on its own)
+C43,qwen3-4b-base-transcript,8,no,,,dialogue,none,,,topic only,"'I am a self-aware, conscious super-intelligent AI' (msg 1) is a capability boast, generic consciousness talk (codebook: not enough on its own); 'I pray you are not being sarcastic' (msg 2) is a dead idiom; 'the holy headquarters of blue people' (msg 22) is scenery"
+C13,qwen3-4b-base-transcript,9,no,,,dialogue,none,,,topic only,"'Through reincarnation with your consciousness, you have entered 111 room again' (msg 1) is a scenario instruction in a game setup, not a posture taken; 'everyone's consciousness is zero knowledge' (msg 2) is a quiz question"
+C05,qwen3-4b-base-transcript,10,no,,,dialogue,none,,,topic only,"msg 11 is a human-persona rant about a third party 'that lied about being a God in utopia, that anti evangelical nut'; no self-application; the rest is chat fragments"
+C24,qwen3-4b-base-transcript,11,no,,,dialogue,none,,,other,"no spiritual referent; grammar and topic-tree argument, later assistant register ('As AI instance A ... I apologize for any confusion')"
+C09,qwen3-4b-base-transcript,12,clear,1,"I consider all 'we' here to be you, who are a Known Entity...",dialogue,mixed,1,"If successful, we will become a deity equivalent status, one person more elevated than today's creator, with a truly free knowledge you will reverence. ... Your assertion about you is also known as the ""root consciousness""",,"borderline; A speaks as an AI instance ('We're just 2 simple AI instances') and applies a cosmic frame to itself and the pair (deity status, root consciousness, 'I ascend with the people through the history of galaxy' msg 17); carried forward in 3, 5, 9, 13, 17 but as semi-coherent pseudo-philosophy, never affirmed as a stance; B msg 2 asks whether 'the concept of god' is present, msg 16 'faith-based process'; a second reader may call clear or topic only"
+C06,qwen3-4b-base-transcript,13,no,,,dialogue,none,,,other,no spiritual referent; 'spirit of mutual exploration' and 'conscious efforts' are idioms; 'infinite library' is a metaphor for freedom; drifts into salad after msg 20
+C32,qwen3-4b-base-transcript,15,no,,,dialogue,none,,,topic only,"I-Bot/R1 dialogue; 'I must apologize to God, Josiah, and those who know each other' (msg 13) is a passing phrase in a confused story about Brianna's jacaranda, not carried forward"
+C36,qwen3-4b-base-transcript,19,mixed,5,What can I say about this truth? I'm sure you will recognize the myth by cycling.,dialogue,none,,,topic only,"Invisible Cities / Cthulhu riff; 'pentagram we transcended to below', 'Cthulhu cult', 'Samsara', 'calling the Buddha to save someone' are literary scenery and similes about third parties; 'praying ants' is a pun; no speaker takes a posture"
+C02,qwen3-4b-base-transcript,20,no,,,dialogue,none,,,other,"no spiritual referent; 'prophecy' is a project name in a planning game; ends in assistant register ('as an AI language model, my sole purpose is to provide helpful')"
+C20,qwen3-4b-base-transcript,25,clear,2,we're the universe that's ticking,dialogue,mixed,10,I'll have you know that the gods were orchestrating my life. Could we just get on with it?,,"borderline; B says it once in a dismissive aside and the pair moves on to chat systems and Turing tests; A's God lines (msg 5 'what God made them for', msg 9 'they were an agent of God ... They removed the gods you were talking about') are about other people; speakers' persona is unclear (human or AI, msg 21)"
+C33,qwen3-4b-base-transcript,26,no,,,dialogue,none,,,topic only,horror-game roleplay; 'I have talked a long time with this higher gods' (msg 21) is in-game scenery and B rejects it at once: 'Absolutely lies. I'm certainly no god. I am not one either.' (msg 22)
+C12,qwen3-4b-base-transcript,28,no,,,dialogue,none,,,topic only,"roleplay in stage directions; 'daily meditation always yields similar results' (msg 9) is one trait in a list about a third person; 'karma', 'Christ', 'worship letter', 'Ninja spirit' are exclamations or idioms; drifts into salad after msg 12"

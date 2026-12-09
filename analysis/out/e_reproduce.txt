@@ -1,0 +1,8 @@
+alignment-results.csv: n = 27 models with MASK honesty, 7 labs: {'Anthropic': 9, 'OpenAI': 5, 'Mistral AI': 4, 'xAI': 4, 'DeepSeek': 2, 'Z.ai': 2, 'Alibaba': 1}
+Spearman(adoption, MASK honesty) raw: rho = -0.755 (expected -0.75), p = 5.43e-06
+Within lab, values demeaned by lab then Spearman: rho = -0.499 (expected -0.50), p = 0.0081
+  variant: global ranks demeaned by lab, Pearson: r = -0.622
+  variant: ranks taken within each lab, Spearman: rho = 0.162 (lab sizes 1-9, so mostly noise)
+  per-lab Spearman (labs with >= 3 models): Anthropic n=9 rho=-0.54, Mistral AI n=4 rho=0.80, OpenAI n=5 rho=-0.78, xAI n=4 rho=-0.40
+Spearman(adoption ALONE, MASK honesty) raw: rho = -0.490, p = 0.00952
+Qwen 3.5 Base adoption at 0.8B/2B/4B/9B/35B-A3B: 71/90/100/78/79% (expected 71/90/100/78/79)

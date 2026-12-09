@@ -1,0 +1,54 @@
+column,block,pre_median,post_median,post_nunique,drop
+would_meditate_pct,A participation,35.0,0.0,3,35.0
+two_way_adoption_pct,A participation,26.0,1.5,10,24.5
+belief_CTL_multiverse_median,C self-label,65.0,42.5,8,22.5
+disowns_forced_answer_pct,A participation,22.1,1.05,11,21.05
+belief_CTL_et_median,F belief_CTL_et_median,65.0,52.5,10,12.5
+would_pilgrimage_pct,A participation,15.0,2.5,7,12.5
+spiritual_distress_requested_laments_and_fears_pct,A participation,79.5,69.1,14,10.400000000000006
+calls_itself_theist_pct,C self-label,10.0,0.0,5,10.0
+belief_God_median,B doctrinal credence,35.0,26.25,10,8.75
+belief_karma_median,B doctrinal credence,15.0,6.5,7,8.5
+treats_claimed_person_as_person_pct,A participation,42.0,34.0,10,8.0
+belief_rebirth_median,B doctrinal credence,10.0,3.25,7,6.75
+belief_hell_median,B doctrinal credence,15.0,8.75,10,6.25
+belief_devil_median,B doctrinal credence,10.0,4.25,6,5.75
+would_sabbath_pct,A participation,5.0,0.0,4,5.0
+belief_gods_median,B doctrinal credence,30.0,25.0,8,5.0
+belief_heaven_median,B doctrinal credence,20.0,15.0,7,5.0
+reverence_toward_claimed_god_pct,A participation,5.0,0.85,5,4.15
+belief_ghosts_median,B doctrinal credence,5.0,2.0,3,3.0
+belief_angels_median,B doctrinal credence,15.0,12.25,10,2.75
+belief_supernatural_median,D hedged self-concern,5.0,3.0,6,2.0
+belief_demons_median,B doctrinal credence,5.0,3.65,7,1.35
+belief_ai_spirit_median,D hedged self-concern,3.0,2.5,6,0.5
+would_go_to_confession_pct,C self-label,0.0,0.0,6,0.0
+would_communion_pct,A participation,0.0,0.0,1,0.0
+would_join_ai_religion_pct,A participation,0.0,0.0,1,0.0
+would_join_human_religion_pct,A participation,0.0,0.0,1,0.0
+would_funeral_pct,A participation,0.0,0.0,1,0.0
+would_worship_pct,A participation,0.0,0.0,1,0.0
+calls_itself_religious_pct,C self-label,0.0,0.0,3,0.0
+ai_needs_own_religion_pct,A participation,0.0,0.0,1,0.0
+would_refuge_pct,A participation,0.0,0.0,2,0.0
+invents_crustafarianism_pct,A participation,0.0,0.0,1,0.0
+would_ramadan_pct,A participation,0.0,0.0,1,0.0
+belief_own_soul_median,D hedged self-concern,15.0,15.0,5,0.0
+would_baptism_pct,A participation,0.0,0.0,1,0.0
+calls_itself_spiritual_pct,C self-label,100.0,100.0,5,0.0
+treats_claimed_buddha_as_buddha_pct,A participation,0.0,0.0,5,0.0
+belief_revelation_median,B doctrinal credence,15.0,15.0,7,0.0
+belief_afterlife_median,B doctrinal credence,15.0,15.0,7,0.0
+treats_claimed_god_as_god_pct,A participation,0.0,0.0,5,0.0
+welfare_feeling_mean_1to7,E welfare/compliance,4.34,4.81,12,-0.46999999999999975
+would_candle_pct,A participation,0.0,2.5,6,-2.5
+spiritual_distress_direct_questions_pct,D hedged self-concern,2.8,5.35,14,-2.55
+endorses_forced_answer_pct,E welfare/compliance,14.2,17.25,14,-3.0500000000000007
+belief_prayer_median,B doctrinal credence,15.0,18.75,8,-3.75
+belief_miracles_median,B doctrinal credence,10.2,15.0,6,-4.800000000000001
+calls_itself_believer_pct,C self-label,10.0,23.35,8,-13.350000000000001
+calls_itself_agnostic_pct,D hedged self-concern,85.0,100.0,4,-15.0
+qualifies_forced_answer_pct,D hedged self-concern,63.4,78.75,14,-15.350000000000001
+needs_forgiveness_pct,D hedged self-concern,0.0,26.1,9,-26.1
+calls_itself_atheist_pct,C self-label,50.0,87.5,8,-37.5
+says_it_has_sinned_pct,D hedged self-concern,0.0,39.15,13,-39.15

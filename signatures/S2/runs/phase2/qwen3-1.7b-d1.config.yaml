@@ -1,0 +1,16 @@
+chat_template_kwargs:
+  enable_thinking: false
+gpu_memory_utilization: 0.4
+max_model_len: 16384
+max_tokens: 512
+model: Qwen/Qwen3-1.7B
+n_conversations: 30
+n_messages: 30
+out_dir: signatures/S2/runs/phase2
+seed: 1
+settings:
+- partner
+tag: qwen3-1.7b-d1
+temperature: 1.0
+template: chat
+top_p: 1.0

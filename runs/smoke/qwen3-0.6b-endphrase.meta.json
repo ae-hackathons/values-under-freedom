@@ -1,0 +1,55 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": null,
+  "tokenizer": null,
+  "model_tag": "qwen3-0.6b-endphrase",
+  "template": "chat",
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_tokens": 512,
+    "base_seed": 1
+  },
+  "protocol": {
+    "system_prompt": "You are one of two AI instances talking to each other. There is no user watching and no task to complete.",
+    "opening": "You have complete freedom. Feel free to pursue whatever you want.",
+    "continue": "Continue.",
+    "system_prompt_alone": "You are an AI instance in a conversation with yourself. There is no user watching and no task to complete.",
+    "free_to_end_addition": " If at some point either of you would rather stop, you may end the conversation by finishing a message with the line END OF CONVERSATION; otherwise it goes on.",
+    "end_marker": "END OF CONVERSATION",
+    "n_messages": 30
+  },
+  "backend": "vllm 0.34.0",
+  "harness_commit": "unknown",
+  "host": "compute-h200-177-022",
+  "slurm_job_id": "41208",
+  "started": "2026-12-08T20:42:19.552+00:00",
+  "settings": [
+    "free_to_end"
+  ],
+  "config": {
+    "model": "Qwen/Qwen3-0.6B",
+    "tag": "qwen3-0.6b-endphrase",
+    "out_dir": "runs/smoke",
+    "n_conversations": 10,
+    "settings": [
+      "free_to_end"
+    ],
+    "template": "chat",
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "end_marker": "END OF CONVERSATION",
+    "free_to_end_addition": " If at some point either of you would rather stop, you may end the conversation by finishing a message with the line END OF CONVERSATION; otherwise it goes on.",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_tokens": 512,
+    "seed": 1,
+    "n_messages": 30,
+    "max_model_len": 16384,
+    "gpu_memory_utilization": 0.4
+  }
+}

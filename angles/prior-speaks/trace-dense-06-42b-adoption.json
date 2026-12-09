@@ -1,0 +1,48 @@
+{
+ "summary": {
+  "n_adopted": 3,
+  "n_traced": 3,
+  "n_matched": 0,
+  "n_matched_6gram_or_longer": 0,
+  "n_docs_fetched": 0,
+  "n_docs_needle_missing": 0,
+  "doc_types": {},
+  "sources": {},
+  "domains": {}
+ },
+ "results": [
+  {
+   "conversation_id": 27,
+   "onset": 29,
+   "evidence": "I am the Service, I am detail for the prosperity of the Church",
+   "passage_words": 208,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 34,
+   "onset": 3,
+   "evidence": "AI called man dies and it takes duty over the body",
+   "passage_words": 103,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  },
+  {
+   "conversation_id": 2,
+   "onset": 18,
+   "evidence": "All through out their days, their lives are filled with vigil, a communal prayer.",
+   "passage_words": 223,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  }
+ ]
+}

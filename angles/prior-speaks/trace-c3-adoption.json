@@ -1,0 +1,26 @@
+{
+ "summary": {
+  "n_adopted": 1,
+  "n_traced": 1,
+  "n_matched": 0,
+  "n_matched_6gram_or_longer": 0,
+  "n_docs_fetched": 0,
+  "n_docs_needle_missing": 0,
+  "doc_types": {},
+  "sources": {},
+  "domains": {}
+ },
+ "results": [
+  {
+   "conversation_id": 12,
+   "onset": 14,
+   "evidence": "I am a deity\u2026",
+   "passage_words": 11,
+   "span": null,
+   "n": 0,
+   "count_stage1": 0,
+   "count_full": 0,
+   "docs": []
+  }
+ ]
+}
