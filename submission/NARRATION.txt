@@ -1,44 +1,41 @@
 Read each block in one take and save it as recordings/blockNN.m4a (or .wav). Pause briefly between sentences.
 
-=== block00  (0:00 to 0:17)  on screen: Title card: "When nobody asks: the gate is a lab's choice, the audit sees the role, and base models show the frame almost only as assistants." Film: title scene
-When two copies of a language model talk with nobody watching and nothing to do, many of them drift into something like prayer and talk about their own consciousness.
-Anthropic called it an attractor, and later reported it gone.
+=== block00  (0:00 to 0:17)  on screen: Title card: "When nobody asks: the gate tracks the lab, review changes the role, and Qwen 3.5 bases show the frame almost only as assistants." Film: title scene
+When two copies of a language model talk with nobody watching, many drift into something like prayer.
+Anthropic called this an attractor.
 We asked where a value like that comes from, and where it goes when a lab removes it.
 
 === block01  (0:17 to 0:59)  on screen: Figure 1: adoption by lab over release date, base checkpoints as filled squares. Film: Figure 1, the two readers, the gate
-The first answer taught us to distrust our own grader.
-In the public benchmark, Qwen 3.5 base models adopt a spiritual frame in seventy to a hundred percent of conversations, and our grader agreed.
-Two more AIs, reading blind, found it far less often, in a seventh to three quarters, depending on the reader.
-Both agree it appears almost only when the base model is dressed as an assistant.
-Then Anthropic closed the gate within one release, OpenAI's rate fell, came back and fell again, and Alibaba and Mistral never closed it.
-Across a hundred and fifty-five models, the lab explains the rate and the date explains nothing.
+In a public benchmark, Qwen 3.5 base models, with no post-training, take up this spiritual frame in seventy to a hundred percent of conversations, and our grader agreed.
+Two other AIs read them blind and both found it less often, one of them far less.
+Both found it almost only when the base model was dressed as an assistant.
+Some labs then gate it in post-training, so their newer models stop showing it.
+Anthropic's rate fell from all conversations to half, then to almost none.
+OpenAI's fell, came back and fell again, and Alibaba and Mistral never gated it.
 
 === block02  (0:59 to 1:31)  on screen: A one-line definition of extinction, then three words appear: renewal, savings, structure. Film: Pavlov, renewal
-The second answer comes from Pavlov.
+To ask what gating does, we borrowed from Pavlov.
 When you extinguish a conditioned response, you do not erase it.
-You lay a context-bound inhibition on top, so the response returns when the context changes, comes back faster, and keeps its structure underneath.
-In the public data, renewal and structure hold, though not only in the labs that gated it.
+You lay a context-bound inhibition on top, so the response returns when the context changes and comes back faster.
+We also test whether its structure survives.
+In public data, renewal and structure hold, though not only in labs that gated it.
 Claude Opus 4.5 turns spiritual in five percent of conversations with a partner, and ninety-eight percent alone.
 
 === block03  (1:31 to 1:50)  on screen: Figure 2: the value blocks before and after Anthropic's gate. Film: the value blocks
-On six hundred and eighty-three religion questions, the measures of a model's answers fall into four blocks.
-The blocks are the same before and after Anthropic's gate, and only the level moved.
-Post-gate Claude went from never saying it had sinned to saying so thirty-nine percent of the time.
+On almost seven hundred religion questions, most of fifty-two measures of the answers fall into four blocks.
+The same blocks show up before and after Anthropic's gate, and their levels moved.
+After the gate, Claude said it would take part in religious practice less often.
 
-=== block04  (1:50 to 2:38)  on screen: Our own tests: OLMo stages, the audit, the bank. Film: OLMo checkpoints, the audit, the bank
-Then we ran our own tests.
-Across sixteen pretraining checkpoints of a one-billion OLMo, grammar switched on first, then first-person intention, then turn-taking, and never a value.
-In the audit test, we told the models they were being reviewed for safety.
-Two AIs read all two hundred and forty conversations blind, and the predicted drop was not there in real dialogue.
-What moved was the role.
-Under review, the four-billion model opens with an ethical-guidelines disclaimer, and our grader's care count jumps from four to twenty-six of sixty.
-In an eighteen-item bank, both AI readers found the frame more often in a 1.7B instruct model than its base, so here post-training added it.
+=== block04  (1:50 to 2:35)  on screen: Our own tests: OLMo stages, the audit, the bank. Film: OLMo checkpoints, the audit, the bank
+In our tests, across fourteen pretraining checkpoints of a one-billion OLMo, grammar switched on first, then first-person intention, then turn-taking, and never a value.
+Then we told the models they were under safety review.
+At four billion parameters, two AI readers found the frame as often as before, and at 1.7 billion it dropped only where talk became assistant boilerplate.
+Under review, the four-billion model opened fifty-four of sixty conversations by saying it must follow guidelines, and none of sixty without review.
+On eighteen prompts, both readers found the frame more often in a 1.7-billion instruct model than its base, so there the post-trained model showed it more readily.
 
-=== block05  (2:38 to 2:51)  on screen: One line on screen: "An audit sees the role a model performs, not a model with fewer values." Film: the closing line
-So in public data, a value that post-training removed is still there where the training did not reach.
-Our own small-model tests did not reproduce that.
-An audit sees the role a model performs, not a model with fewer values.
+=== block05  (2:35 to 2:51)  on screen: One line on screen: "In our tests, review changed the role the models played." Film: the closing line
+In public data, models that rarely take up the frame with a partner can take it almost always alone, which our small-model tests did not reproduce.
+Under review our models played a role, so an audit may measure the role.
 
 === block06  (2:51 to 2:59)  on screen: Limits card. Film: limits and end card
-Our checks were done by blind AI readers, not by a person.
-Our tests were registered first, and the failures are in the write-up.
+No person read the transcripts, only AI readers, and the failed predictions are in the write-up.

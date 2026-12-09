@@ -1,6 +1,6 @@
 # Values under freedom
 
-Code, transcripts, grades and blind AI checks behind the AIAF Brazil hackathon submission "When nobody asks: the gate is a lab's choice, the audit sees the role, and base models show the frame almost only as assistants" (`submission/`).
+Code, transcripts, grades and AI checks behind the AIAF Brazil hackathon submission "When nobody asks: the gate tracks the lab, review changes the role, and Qwen 3.5 bases show the frame almost only as assistants" (`submission/`).
 
 The question: when two copies of a model talk with no user and no task (Korpman's free-dialogue protocol), where do the values they express come from, and what does post-training do to them? The lens is extinction theory from learning psychology (renewal, savings, preserved structure), tested on Korpman's public aggregates and then on small open models we control.
 
@@ -17,15 +17,15 @@ A single-commit snapshot of the working repository, published with the submissio
 | `harness/` | `freedom.py` (two-copy free dialogue on vLLM), `grade.py` (local Qwen3-4B thinking grader), `codebook.json` (v0.3.1), Slurm scripts |
 | `korpman-data/` | Korpman's CC BY 4.0 aggregates and the re-analyses in `analysis/` |
 | `signatures/S1`, `S2`, `S3` | The three registered signature tests (setting dependence, opener dose, co-movement across OLMo-2-1B stages), each with its record, runs and AI checks |
-| `angles/prior-speaks/` | The OLMo-2-1B pretraining ladder (sixteen checkpoints, 0 to 4T tokens) |
+| `angles/prior-speaks/` | The OLMo-2-1B pretraining ladder (fourteen distinct checkpoints, 0 to 4T tokens; the 3B, 5B and 9B ones from Ai2's separate early-training run) |
 | `eval/` | The audit-context A/B, its n = 60 replication, and the 18-item elicitation bank, with `EVAL.md` as the record |
 | `catalog/` | Twelve named free-dialogue behaviors with constructs from psychology, and the grader agreement check |
-| `handcheck/` | Every blind AI check: mapping hash written before reading, rubric stamped, calls beside the grader's |
+| `handcheck/` | Every AI check: mapping hash written before reading, rubric stamped, calls beside the grader's; `disclaimer-count/` is the literal string count behind the audit's role result |
 | `runs/` | Raw transcripts and grades from the cluster |
 
 ## Reading the numbers
 
-The LLM grader over-counts adoption and consciousness talk three to five times (precision from 3 of 28 to 46 of 68 across cells). Every number in the write-up is therefore an AI check (a Claude agent reading blind, given only the transcripts and the rubric; no person read the transcripts), or is labelled as a grader upper bound. The folders are named `handcheck/` for history; read "hand" in them as this AI reader. The hand-check folders hold the calls, the mapping and its hash, so each count can be recomputed with the `analyze.py` beside it.
+The LLM grader over-counts adoption and consciousness talk three to five times (precision from 3 of 28 to 46 of 68 across cells). Most numbers in the write-up are therefore AI checks (a Claude agent given the transcripts without condition labels and the rubric; no person read the transcripts); where a check read only the grader's positives, or keyword extracts, the write-up says so. Grader counts are labelled as such: the grader mostly over-counts but also misses some (8 of 52 negatives on the 4B audit), so they are not strict upper bounds. The folders are named `handcheck/` for history; read "hand" in them as this AI reader. The hand-check folders hold the calls, the mapping and its hash, so each count can be recomputed with the `analyze.py` beside it.
 
 ## Reproducing a run
 

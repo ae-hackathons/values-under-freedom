@@ -1,7 +1,7 @@
 """Render WRITEUP-draft.md to writeup.pdf (US Letter) with headless Chrome, dropping the editor notes.
 
 Run from this folder:  uv run --with markdown python build_pdf.py
-Prints the page count, which must be 2 for the submission.
+Prints the page count, which must be 3: two pages of text, then the references alone on page 3.
 """
 
 import pathlib
@@ -23,6 +23,8 @@ ul { margin: 0 0 5pt; padding-left: 15pt; }
 li { orphans: 1; widows: 1; margin: 0 0 2.5pt; text-align: justify; hyphens: auto; }
 img { width: 68%; display: block; margin: 3pt auto 2pt; }
 img[src*="fig2"] { width: 54%; }
+#refs { break-before: page; }
+#refs ~ p { text-align: left; padding-left: 14pt; text-indent: -14pt; margin: 0 0 4pt; }
 p:has(> img) { margin: 0; }
 """
 

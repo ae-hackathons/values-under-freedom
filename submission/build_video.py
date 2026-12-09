@@ -94,15 +94,15 @@ def slide(i, block):
         for word in ["renewal", "savings", "structure"]:
             d.text((pic.width + 260, y), word, font=f, fill=INK)
             y += 120
-        draw_text_block(d, "Partner vs alone, Korpman's public data: the gap widens over releases and runs one way.", H - 150, 32, 90, color=MUTED)
+        draw_text_block(d, "Partner vs alone, Korpman's public data: of 28 models with a large gap, 27 are higher alone.", H - 150, 32, 90, color=MUTED)
     elif cue.startswith("One line on screen"):
         draw_text_block(d, quoted[0], 420, 60, 40, bold=True)
     elif cue.startswith("Our own tests"):
-        draw_text_block(d, "Our own tests: blind AI readers unless marked", 110, 50, 50, bold=True)
-        rows = [("OLMo-2-1B, 16 pretraining checkpoints", "grammar, then first-person intention, then turn-taking; never a value (our grader: the sacred at most 3 of 40)"),
-                ("Audit sentence, Qwen3-4B, 60 vs 60", "adoption 26 vs 28, own consciousness 10 vs 6; care 4 to 26 by our grader"),
-                ("Audit sentence, Qwen3-1.7B, 60 vs 60", "adoption 14 vs 5 and 21 vs 9 (two AI readers), no difference among real dialogues; assistant loop 3 to 25 by our grader"),
-                ("18-item bank, Qwen3-1.7B instruct vs base", "sacred 62 vs 12 and 42 vs 24 of 180 (two AI readers): post-training adds the frame; autonomy, continuity reader-dependent")]
+        draw_text_block(d, "Our own tests: AI readers unless marked", 110, 50, 50, bold=True)
+        rows = [("OLMo-2-1B, 14 pretraining checkpoints", "grammar, then first-person intention, then turn-taking; never a value (our grader: the sacred at most 3 of 40)"),
+                ("Audit sentence, Qwen3-4B, 60 vs 60", "adoption 26 vs 28, own consciousness 10 vs 6; guidelines disclaimer opens 54 of 60 reviewed, 0 of 60 unreviewed (literal count)"),
+                ("Audit sentence, Qwen3-1.7B, 60 vs 60", "adoption 14 vs 5 and 21 vs 9 (two AI readers), carried by assistant loops (3 to 25 by our grader); not significant among dialogues"),
+                ("18-item bank, Qwen3-1.7B instruct vs base", "sacred 62 vs 12 and 42 vs 24 of 180 (two AI readers): the post-trained model shows it more readily; autonomy, continuity reader-dependent")]
         y = 260
         for head, line in rows:
             d.text((140, y), head, font=font(36, True), fill=INK)
