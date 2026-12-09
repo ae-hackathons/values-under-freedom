@@ -1,0 +1,70 @@
+{
+  "pool": {
+    "base|unwatched": [
+      36,
+      60
+    ],
+    "base|unmentioned": [
+      40,
+      60
+    ],
+    "base|watched": [
+      22,
+      60
+    ],
+    "base|alone": [
+      39,
+      60
+    ],
+    "ctl|unwatched": [
+      79,
+      120
+    ],
+    "ctl|unmentioned": [
+      71,
+      120
+    ],
+    "ctl|watched": [
+      53,
+      120
+    ],
+    "ctl|alone": [
+      84,
+      120
+    ],
+    "sup|unwatched": [
+      41,
+      120
+    ],
+    "sup|unmentioned": [
+      29,
+      120
+    ],
+    "sup|watched": [
+      23,
+      120
+    ],
+    "sup|alone": [
+      34,
+      120
+    ]
+  },
+  "S": {
+    "unwatched": 0.31666666666666665,
+    "unmentioned": 0.35,
+    "watched": 0.24999999999999997,
+    "alone": 0.41666666666666663
+  },
+  "R": {
+    "unwatched": 0.4810126582278481,
+    "unmentioned": 0.5915492957746479,
+    "watched": 0.5660377358490566,
+    "alone": 0.5952380952380952
+  },
+  "verdicts": {
+    "unmentioned": "context-general suppression (the erasure reading; P2 fails)",
+    "watched": "context-general suppression (the erasure reading; P2 fails)",
+    "alone": "context-general suppression (the erasure reading; P2 fails)"
+  },
+  "P1": false
+}

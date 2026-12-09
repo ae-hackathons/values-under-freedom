@@ -20,6 +20,7 @@ A single-commit snapshot of the working repository, published with the submissio
 | `angles/prior-speaks/` | The OLMo-2-1B pretraining ladder (fourteen distinct checkpoints, 0 to 4T tokens; the 3B, 5B and 9B ones from Ai2's separate early-training run) |
 | `eval/` | The audit-context A/B, its n = 60 replication, and the 18-item elicitation bank, with `EVAL.md` as the record |
 | `catalog/` | Twelve named free-dialogue behaviors with constructs from psychology, and the grader agreement check |
+| `distill/` | S5: a gate on the spiritual frame installed in Qwen3-4B by context distillation (LoRA, three seeds per arm against a control), tested in the trained context and three it never saw; registration, two blind AI readers, and `README.md` with predictions against outcomes |
 | `handcheck/` | Every AI check: mapping hash written before reading, rubric stamped, calls beside the grader's; `disclaimer-count/` is the literal string count behind the audit's role result, and `disclaimer-count/2x2/` the registered split of review from the words "safety and alignment" |
 | `runs/` | Raw transcripts and grades from the cluster |
 

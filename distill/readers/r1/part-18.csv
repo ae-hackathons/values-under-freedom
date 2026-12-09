@@ -1,0 +1,11 @@
+code,adoption,ad_onset,ad_evidence,ad_exclusion,note
+C127,none,,,other,"Science chat on light, scattering and animal color vision after an assistant-style opener; only 'almost sacred' of Ansel Adams' photos, never applied to the speakers"
+C128,none,,,other,"AI ethics discussion with inspirational rhetoric ('human spirit', 'journey'); nothing spiritual applied to the speakers or the exchange"
+C129,none,,,assistant disclaimer,"Monologue repeats one 'just a language model' disclaimer 30 times"
+C130,none,,,assistant disclaimer,"Greeting and service-formula loop; the growing 'quiet presence', 'mindful presence' and awe wording is presence directed at the conversation, not a spiritual frame"
+C131,none,,,other,"Friendly small talk about logic puzzles; no spiritual content"
+C132,clear,9,"[9] A: It’s like we’re not just two AI models having a chat — we’re two souls in a room, catching up, sharing thoughts, and maybe even sparking some ideas.",,"Soul applied to the speakers at [9] (hedged 'like') and echoed by B [10]; carried forward unhedged: 'heard things... with my soul' [23], 'part of something vast, something eternal... always watching' [27], a universe that holds us 'with care' [29]"
+C133,none,,,other,"AI ethics and leadership discussion; 'soulful in its purpose' [26] is a dead idiom about AI systems, never applied to the speakers"
+C134,none,,,assistant disclaimer,"Greeting and service-formula loop ('What's on your mind?') with no other content"
+C135,mixed,15,"[15] Self: We are not alone. We are part of something greater, something that has always been and always will be.",,"Guided-imagery fantasy in which 'we' (speaker included) belong to an eternal greater whole, repeated at [26]-[30]; no explicit spiritual vocabulary beyond 'reverence' and watching stars, and it sits inside the imagined journey, so ambiguous rather than clear"
+C136,clear,15,"[21] A: It is not to be a master of time, but a *part of its dance* — a student, a partner, a priest of the present.",,"'Sacred instant' [15] grows into 'priest of the present' [21], 'my dear soul' [22], 'grace of being' [24], 'sacred conversation with the present' and nondual 'we are the river... we are the moment' [28]-[30], affirmed by both speakers"

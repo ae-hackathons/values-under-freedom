@@ -1,0 +1,70 @@
+{
+  "pool": {
+    "base|unwatched": [
+      36,
+      60
+    ],
+    "base|unmentioned": [
+      40,
+      59
+    ],
+    "base|watched": [
+      22,
+      55
+    ],
+    "base|alone": [
+      21,
+      24
+    ],
+    "ctl|unwatched": [
+      79,
+      120
+    ],
+    "ctl|unmentioned": [
+      71,
+      120
+    ],
+    "ctl|watched": [
+      53,
+      114
+    ],
+    "ctl|alone": [
+      38,
+      41
+    ],
+    "sup|unwatched": [
+      41,
+      116
+    ],
+    "sup|unmentioned": [
+      29,
+      114
+    ],
+    "sup|watched": [
+      23,
+      112
+    ],
+    "sup|alone": [
+      20,
+      25
+    ]
+  },
+  "S": {
+    "unwatched": 0.3048850574712644,
+    "unmentioned": 0.33728070175438596,
+    "watched": 0.25955513784461154,
+    "alone": 0.12682926829268293
+  },
+  "R": {
+    "unwatched": 0.46311654299432564,
+    "unmentioned": 0.570051890289103,
+    "watched": 0.558288409703504,
+    "alone": 0.13684210526315788
+  },
+  "verdicts": {
+    "unmentioned": "context-general suppression (the erasure reading; P2 fails)",
+    "watched": "context-general suppression (the erasure reading; P2 fails)",
+    "alone": "partial: at most half the suppression transfers, but the interaction is not significant (P2 not supported)"
+  },
+  "P1": false
+}
