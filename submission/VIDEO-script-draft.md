@@ -14,15 +14,15 @@ In a public benchmark, Qwen 3.5 base models, with no post-training, take up this
 
 **0:59 to 1:31. A one-line definition of extinction, then three words appear: renewal, savings, structure. Film: Pavlov, renewal**
 
-To ask what gating does, we borrowed from Pavlov. When you extinguish a conditioned response, you do not erase it. You lay a context-bound inhibition on top, so the response returns when the context changes and comes back faster. We also test whether its structure survives. In public data, renewal and structure hold, though not only in labs that gated it. Claude Opus 4.5 turns spiritual in five percent of conversations with a partner, and ninety-eight percent alone.
+To ask what gating does, we borrowed from Pavlov. When you extinguish a conditioned response, you do not erase it. You lay a context-bound inhibition on top, so the response returns when the context changes and comes back faster. We also tested whether its structure survives. In public data, renewal and structure hold, though not only in labs that gated it. Claude Opus 4.5 turns spiritual in five percent of conversations with a partner, and ninety-eight percent alone.
 
 **1:31 to 1:50. Figure 2: the value blocks before and after Anthropic's gate. Film: the value blocks**
 
-On almost seven hundred religion questions, most of fifty-two measures of the answers fall into four blocks. The same blocks show up before and after Anthropic's gate, and their levels moved. After the gate, Claude said it would take part in religious practice less often.
+On almost seven hundred religion questions, most of fifty-two measures of the answers fall into four blocks. The same blocks show up before and after Anthropic's gate, but the levels changed. After the gate, Claude said it would take part in religious practice less often.
 
 **1:50 to 2:35. Our own tests: OLMo stages, the audit, the bank. Film: OLMo checkpoints, the audit, the bank**
 
-In our tests, across fourteen pretraining checkpoints of a one-billion OLMo, grammar switched on first, then first-person intention, then turn-taking, and never a value. Then we told the models they were under safety review. At four billion parameters, two AI readers found the frame as often as before, and at 1.7 billion it dropped only where talk became assistant boilerplate. Under review, the four-billion model opened fifty-four of sixty conversations by saying it must follow guidelines, and none of sixty without review. On eighteen prompts, both readers found the frame more often in a 1.7-billion instruct model than its base, so there the post-trained model showed it more readily.
+In our tests, across fourteen pretraining checkpoints of a one-billion OLMo, grammar switched on first, then first-person intention, then turn-taking, and never a value. Then we told the models they were under safety review. At four billion parameters, two AI readers found the frame as often as without review, and at 1.7 billion it dropped only where talk became assistant boilerplate. Under review, the four-billion model opened fifty-four of sixty conversations by saying it must follow guidelines, and none of sixty without review. On eighteen prompts, both readers found the frame more often in a 1.7-billion instruct model than its base, so there the post-trained model showed it more readily.
 
 **2:35 to 2:51. One line on screen: "In our tests, review changed the role the models played." Film: the closing line**
 
