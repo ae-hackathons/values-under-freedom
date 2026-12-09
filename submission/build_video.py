@@ -110,7 +110,7 @@ def slide(i, block):
             y = draw_text_block(d, line, y, 34, 95, color=MUTED, center=False) + 36
     elif cue.startswith("Limits card"):
         draw_text_block(d, "Limits", 220, 56, 40, bold=True)
-        for j, line in enumerate(["Counts from blind AI readers, not a person", "Small open models, a few seeds", "Tests registered before reading; the failed ones are in the write-up"]):
+        for j, line in enumerate(["Checks by blind AI readers, not a person; grader counts are marked", "Public numbers: one benchmark, one grader", "Tests registered before reading; the failed ones are in the write-up"]):
             draw_text_block(d, line, 400 + j * 110, 40, 60, color=MUTED)
     else:
         draw_text_block(d, cue.rstrip("."), 380, 52, 44, bold=True)
